@@ -103,7 +103,7 @@
     "arguments": [
       "show"
     ],
-    "id": "dataAthenaTerritoryList",
+    "id": "dataAthenaTerritoryListFull",
     "url": "https://athena.wynntils.com/cache/get/territoryList?show=%{show}"
   },
   {
