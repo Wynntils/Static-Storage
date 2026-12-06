@@ -1,0 +1,20 @@
+name: Deploy CDN
+
+# The hash workflow's own commits carry [skip ci] and fire no push workflows, so also run after it finishes.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Hash and Format urls.json]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  dispatch:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.CDN_DISPATCH_TOKEN }}
+        run: gh api repos/Wynntils/Content-Delivery-Network/dispatches -f event_type=static-storage-updated
