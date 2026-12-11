@@ -26201,7 +26201,7 @@
     "internalName": "Baleful Blizzard",
     "lore": "<span class='font-ascii' style='color:#AAAAAA'>Whipping, chilling winds, and circling hailstones the size of boulders-the eye of your storm is the only safe place to be.</span>",
     "majorIds": {
-      "Ice Storm": "<span class='font-ascii' style='color:#AAAAAA'>Arrow Shield and Snowstorm's radius' increase by 6 blocks. Arrow Shield's charges are doubled, but no longer give defense.</span>"
+      "Ice Storm": "<span class='font-ascii' style='color:#AAAAAA'>Arrow Shield's radius is increased by 6 blocks, and enemies in range will be slowed by 40%. Arrow Shield's charges are doubled, but no longer give defense.</span>"
     },
     "powderSlots": 2,
     "requirements": {
@@ -26222,7 +26222,7 @@
     "jsonMajorIds": {
       "Ice Storm": [
         {
-          "text": "Arrow Shield and Snowstorm's radius' increase by 6 blocks. Arrow Shield's charges are doubled, but no longer give defense.",
+          "text": "Arrow Shield's radius is increased by 6 blocks, and enemies in range will be slowed by 40%. Arrow Shield's charges are doubled, but no longer give defense.",
           "color": "#AAAAAA"
         }
       ]
@@ -136988,7 +136988,7 @@
     "internalName": "H-945 M.A.D",
     "lore": "<span class='font-ascii' style='color:#AAAAAA'>For whatever reason, the engineer who designed this weapon is infamous for adding unnecessary self-destruct buttons to all her inventions.</span>",
     "majorIds": {
-      "Mayday": "<span class='font-ascii' style='color:#AAAAAA'>Jasmine Bloom deals no damage but makes enemies 10% more vulnerable, and causes Swan Dive to only activate at max Momemtum, dealing <span class='font-ascii' style='color:#FF5555'><span class='font-common'></span>+400%</span>. </span></span>"
+      "Mayday": "<span class='font-ascii' style='color:#AAAAAA'>Jasmine Bloom deals no damage but makes enemies 10% more vulnerable, and causes Swan Dive to only activate at max Momentum, dealing <span class='font-ascii' style='color:#FF5555'><span class='font-common'></span>+400%</span>. </span></span>"
     },
     "powderSlots": 4,
     "requirements": {
@@ -137010,7 +137010,7 @@
     "jsonMajorIds": {
       "Mayday": [
         {
-          "text": "Jasmine Bloom deals no damage but makes enemies 10% more vulnerable, and causes Swan Dive to only activate at max Momemtum, dealing ",
+          "text": "Jasmine Bloom deals no damage but makes enemies 10% more vulnerable, and causes Swan Dive to only activate at max Momentum, dealing ",
           "color": "#AAAAAA"
         },
         {
