@@ -1687,6 +1687,14 @@
                 }
             },
             {
+                "name": "Citadel Sweep",
+                "coordinates": {
+                    "x": -1690,
+                    "y": 179,
+                    "z": -708
+                }
+            },
+            {
                 "name": "Dash Across the Dunes",
                 "coordinates": {
                     "x": 1386,
@@ -1716,6 +1724,14 @@
                     "x": -2018,
                     "y": 43,
                     "z": -4822
+                }
+            },
+            {
+                "name": "Passing Past Pirates",
+                "coordinates": {
+                    "x": -613,
+                    "y": 79,
+                    "z": -3144
                 }
             },
             {

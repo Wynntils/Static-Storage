@@ -100,7 +100,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "400% ",
+              "text": "25% ",
               "color": "#FFFFFF"
             },
             {
@@ -132,7 +132,7 @@
               "color": "#555555"
             },
             {
-              "text": "330%",
+              "text": "15%",
               "color": "#555555"
             },
             {
@@ -1721,7 +1721,21 @@
           ],
           [
             {
-              "text": "damaging nearby enemies.",
+              "text": "damaging nearby enemies",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "every ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "0.25s",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": ".",
               "color": "#AAAAAA"
             }
           ],
@@ -1752,16 +1766,17 @@
               "color": "#FFFFFF"
             },
             {
-              "text": "Mana.",
+              "text": "Mana,",
               "color": "#AAAAAA"
             }
           ],
           [
             {
-              "text": " ",
+              "text": "and deals the damage instantly.",
               "color": "#AAAAAA"
             }
           ],
+          [],
           [
             {
               "text": "",
@@ -1777,11 +1792,11 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "100% ",
+              "text": "200% ",
               "color": "#FFFFFF"
             },
             {
-              "text": "(of your DPS)",
+              "text": "(of your DPS, per hit)",
               "color": "#555555"
             }
           ],
@@ -1809,7 +1824,7 @@
               "color": "#555555"
             },
             {
-              "text": "70%",
+              "text": "120%",
               "color": "#555555"
             },
             {
@@ -1841,12 +1856,35 @@
               "color": "#555555"
             },
             {
-              "text": "30%",
+              "text": "80%",
               "color": "#555555"
             },
             {
               "text": ")",
               "color": "#555555"
+            }
+          ],
+          [
+            {
+              "text": " ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "",
+              "font": "common",
+              "color": "#FF55FF"
+            },
+            {
+              "text": " ",
+              "color": "#FF55FF"
+            },
+            {
+              "text": "Duration: ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "2s",
+              "color": "#FFFFFF"
             }
           ]
         ],
@@ -2420,25 +2458,29 @@
               "color": "#AAAAAA"
             },
             {
-              "text": ", instead summon",
+              "text": ", instead summon ",
               "color": "#AAAAAA"
-            }
-          ],
-          [
+            },
             {
               "text": "2 ",
               "color": "#FFFFFF"
             },
             {
-              "text": "orbs of light with ",
+              "text": "orbs",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "of light with ",
               "color": "#AAAAAA"
             },
             {
-              "text": "200 ",
+              "text": "40% ",
               "color": "#FFFFFF"
             },
             {
-              "text": "Health that will",
+              "text": "of your max health that will",
               "color": "#AAAAAA"
             }
           ],
@@ -2464,13 +2506,13 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "20%",
+              "text": "12%",
               "color": "#FFFFFF"
             }
           ],
           [
             {
-              "text": "of their Health. They can be healed back.",
+              "text": "of their health. They can be healed back.",
               "color": "#AAAAAA"
             }
           ],
@@ -2514,7 +2556,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "120% ",
+              "text": "140% ",
               "color": "#FFFFFF"
             },
             {
@@ -2546,7 +2588,7 @@
               "color": "#555555"
             },
             {
-              "text": "90%",
+              "text": "100%",
               "color": "#555555"
             },
             {
@@ -2578,7 +2620,7 @@
               "color": "#555555"
             },
             {
-              "text": "15%",
+              "text": "20%",
               "color": "#555555"
             },
             {
@@ -2610,7 +2652,7 @@
               "color": "#555555"
             },
             {
-              "text": "15%",
+              "text": "20%",
               "color": "#555555"
             },
             {
@@ -2641,8 +2683,7 @@
         "cost": 2,
         "willBlock": [
           "Psychokinesis",
-          "Meteor Shower",
-          "Void Acceleration"
+          "Meteor Shower"
         ],
         "blockedBy": [],
         "requiredAbility": "Meteor",
@@ -2683,6 +2724,7 @@
             },
             {
               "text": " grants up",
+              "underline": true,
               "color": "#AAAAAA"
             }
           ],
@@ -2751,7 +2793,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "-1",
+              "text": "-1.5",
               "color": "#FFFFFF"
             },
             {
@@ -4112,7 +4154,8 @@
           "col": 8
         },
         "connections": [
-          31
+          31,
+          34
         ]
       },
       {
@@ -4209,6 +4252,7 @@
             },
             {
               "text": " grants up",
+              "underline": true,
               "color": "#AAAAAA"
             }
           ],
@@ -4463,7 +4507,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -4596,12 +4641,11 @@
         "location": {
           "page": 5,
           "row": 1,
-          "col": 4
+          "col": 5
         },
         "connections": [
           33,
           37,
-          41,
           38,
           35
         ]
@@ -5232,11 +5276,11 @@
         "location": {
           "page": 5,
           "row": 3,
-          "col": 3
+          "col": 4
         },
         "connections": [
-          41,
-          38
+          38,
+          41
         ]
       },
       {
@@ -5650,7 +5694,7 @@
         },
         "connections": [
           42,
-          48
+          47
         ]
       },
       {
@@ -5734,7 +5778,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "3s",
+              "text": "2.5s",
               "color": "#FFFFFF"
             }
           ],
@@ -5753,7 +5797,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "3.3s ",
+              "text": "2.8s ",
               "color": "#FFFFFF"
             },
             {
@@ -5783,10 +5827,10 @@
           "col": 0
         },
         "connections": [
-          45,
+          44,
           43,
           41,
-          44
+          45
         ]
       },
       {
@@ -5987,13 +6031,11 @@
         "location": {
           "page": 5,
           "row": 4,
-          "col": 4
+          "col": 5
         },
         "connections": [
-          44,
           43,
-          44,
-          46,
+          45,
           42
         ]
       },
@@ -6097,79 +6139,6 @@
       },
       {
         "id": 43,
-        "name": "Resilient Light",
-        "formattedName": "§f§lResilient Light",
-        "abilityTreeNodeType": "whiteAbilityLocked",
-        "description": [
-          [
-            {
-              "text": " ",
-              "color": "#AAAAAA"
-            }
-          ],
-          [
-            {
-              "text": "Increases the health of ",
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "Ophanim",
-              "underline": true,
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "\u0027s",
-              "color": "#AAAAAA"
-            }
-          ],
-          [
-            {
-              "text": "orbs by ",
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "+800",
-              "color": "#FFFFFF"
-            },
-            {
-              "text": " and reduces the",
-              "color": "#AAAAAA"
-            }
-          ],
-          [
-            {
-              "text": "damage they take when attacking by ",
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "-5%",
-              "color": "#FFFFFF"
-            },
-            {
-              "text": ".",
-              "color": "#AAAAAA"
-            }
-          ]
-        ],
-        "cost": 1,
-        "willBlock": [],
-        "blockedBy": [],
-        "requiredAbility": "Ophanim",
-        "requiredArchetype": null,
-        "requiredLevel": 0,
-        "archetypeInfo": {
-          "archetype": "Light Bender",
-          "color": "#b8b0b0ff"
-        },
-        "location": {
-          "page": 5,
-          "row": 5,
-          "col": 1
-        },
-        "connections": []
-      },
-      {
-        "id": 44,
         "name": "Incandescence",
         "formattedName": "§f§lIncandescence",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -6295,18 +6264,19 @@
         "requiredAbility": "Ophanim",
         "requiredArchetype": null,
         "requiredLevel": 0,
-        "archetypeInfo": null,
+        "archetypeInfo": {
+          "archetype": "Light Bender",
+          "color": "#b8b0b0ff"
+        },
         "location": {
           "page": 5,
           "row": 5,
-          "col": 3
+          "col": 1
         },
-        "connections": [
-          46
-        ]
+        "connections": []
       },
       {
-        "id": 45,
+        "id": 44,
         "name": "Lightweaver",
         "formattedName": "§#ff4545ff§lLightweaver",
         "abilityTreeNodeType": "redAbilityLocked",
@@ -6520,11 +6490,11 @@
           "col": 0
         },
         "connections": [
-          49
+          48
         ]
       },
       {
-        "id": 46,
+        "id": 45,
         "name": "Dimensional Tear",
         "formattedName": "§#ff4545ff§lDimensional Tear",
         "abilityTreeNodeType": "redAbilityLocked",
@@ -6847,12 +6817,12 @@
           "col": 4
         },
         "connections": [
-          47,
-          51
+          46,
+          50
         ]
       },
       {
-        "id": 47,
+        "id": 46,
         "name": "Arcane Speed",
         "formattedName": "§#f747c2ff§lArcane Speed",
         "abilityTreeNodeType": "purpleAbilityLocked",
@@ -6947,13 +6917,13 @@
           "col": 6
         },
         "connections": [
-          51,
-          48,
-          52
+          50,
+          47,
+          51
         ]
       },
       {
-        "id": 48,
+        "id": 47,
         "name": "Larger Mana Bank II",
         "formattedName": "§f§lLarger Mana Bank II",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -7005,12 +6975,12 @@
           "col": 8
         },
         "connections": [
-          52,
-          53
+          51,
+          52
         ]
       },
       {
-        "id": 49,
+        "id": 48,
         "name": "Cheaper Meteor II",
         "formattedName": "§f§lCheaper Meteor II",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -7075,13 +7045,13 @@
           "col": 1
         },
         "connections": [
-          54,
-          50,
-          55
+          53,
+          49,
+          54
         ]
       },
       {
-        "id": 50,
+        "id": 49,
         "name": "Rift Rupture",
         "formattedName": "§#ffe14dff§lRift Rupture",
         "abilityTreeNodeType": "yellowAbilityLocked",
@@ -7333,12 +7303,12 @@
           "col": 3
         },
         "connections": [
-          55,
-          56
+          54,
+          55
         ]
       },
       {
-        "id": 51,
+        "id": 50,
         "name": "Cheaper Ice Snake II",
         "formattedName": "§f§lCheaper Ice Snake II",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -7403,12 +7373,12 @@
           "col": 5
         },
         "connections": [
-          50,
-          56
+          49,
+          55
         ]
       },
       {
-        "id": 52,
+        "id": 51,
         "name": "Psychokinesis",
         "formattedName": "§#f747c2ff§lPsychokinesis",
         "abilityTreeNodeType": "purpleAbilityLocked",
@@ -7478,7 +7448,7 @@
         "connections": []
       },
       {
-        "id": 53,
+        "id": 52,
         "name": "Chaos Explosion",
         "formattedName": "§#ff4545ff§lChaos Explosion",
         "abilityTreeNodeType": "redAbilityLocked",
@@ -7544,7 +7514,7 @@
         "cost": 2,
         "willBlock": [],
         "blockedBy": [],
-        "requiredAbility": null,
+        "requiredAbility": "Arcane Transfer",
         "requiredArchetype": {
           "name": "Arcanist",
           "required": 8
@@ -7560,12 +7530,12 @@
           "col": 8
         },
         "connections": [
-          59,
-          60
+          58,
+          59
         ]
       },
       {
-        "id": 54,
+        "id": 53,
         "name": "Augury",
         "formattedName": "§f§lAugury",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -7622,13 +7592,13 @@
           "col": 0
         },
         "connections": [
-          61,
-          55,
-          57
+          60,
+          54,
+          56
         ]
       },
       {
-        "id": 55,
+        "id": 54,
         "name": "Frigid Grasp",
         "formattedName": "§f§lFrigid Grasp",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -7886,13 +7856,13 @@
           "col": 2
         },
         "connections": [
-          57,
           56,
-          58
+          55,
+          57
         ]
       },
       {
-        "id": 56,
+        "id": 55,
         "name": "Time Dilation",
         "formattedName": "§#99e9ffff§lTime Dilation",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -8009,12 +7979,12 @@
           "col": 4
         },
         "connections": [
-          58,
-          63
+          57,
+          62
         ]
       },
       {
-        "id": 57,
+        "id": 56,
         "name": "Searing Light",
         "formattedName": "§f§lSearing Light",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -8042,10 +8012,47 @@
           ],
           [
             {
-              "text": " ",
+              "text": "Sunshower",
+              "underline": true,
+              "color": "#AAAAAA"
+            },
+            {
+              "text": " now deals damage every ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "0.15s",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": ",",
               "color": "#AAAAAA"
             }
           ],
+          [
+            {
+              "text": "but only lasts for ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "60%",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": " of ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "Heal",
+              "underline": true,
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "\u0027s duration. ",
+              "color": "#AAAAAA"
+            }
+          ],
+          [],
           [
             {
               "text": "",
@@ -8061,11 +8068,11 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+80% ",
+              "text": "+25% ",
               "color": "#FFFFFF"
             },
             {
-              "text": "(of your DPS)",
+              "text": "(of your DPS, per hit)",
               "color": "#555555"
             }
           ],
@@ -8093,7 +8100,7 @@
               "color": "#555555"
             },
             {
-              "text": "+50%",
+              "text": "+15%",
               "color": "#555555"
             },
             {
@@ -8125,7 +8132,7 @@
               "color": "#555555"
             },
             {
-              "text": "+20%",
+              "text": "+5%",
               "color": "#555555"
             },
             {
@@ -8157,7 +8164,7 @@
               "color": "#555555"
             },
             {
-              "text": "+10%",
+              "text": "+5%",
               "color": "#555555"
             },
             {
@@ -8184,7 +8191,7 @@
         "connections": []
       },
       {
-        "id": 58,
+        "id": 57,
         "name": "Accelerated Strike",
         "formattedName": "§#ffe14dff§lAccelerated Strike",
         "abilityTreeNodeType": "yellowAbilityLocked",
@@ -8311,7 +8318,7 @@
         "connections": []
       },
       {
-        "id": 59,
+        "id": 58,
         "name": "Arcane Power",
         "formattedName": "§#ffe14dff§lArcane Power",
         "abilityTreeNodeType": "yellowAbilityLocked",
@@ -8458,12 +8465,12 @@
           "col": 6
         },
         "connections": [
-          60,
-          64
+          59,
+          63
         ]
       },
       {
-        "id": 60,
+        "id": 59,
         "name": "Frost Dragon\u0027s Breath",
         "formattedName": "§#99e9ffff§lFrost Dragon\u0027s Breath",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -8697,7 +8704,7 @@
         "cost": 2,
         "willBlock": [],
         "blockedBy": [],
-        "requiredAbility": null,
+        "requiredAbility": "Chaos Explosion",
         "requiredArchetype": null,
         "requiredLevel": 0,
         "archetypeInfo": {
@@ -8710,11 +8717,11 @@
           "col": 8
         },
         "connections": [
-          64
+          63
         ]
       },
       {
-        "id": 61,
+        "id": 60,
         "name": "Everlasting Light",
         "formattedName": "§f§lEverlasting Light",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -8727,15 +8734,11 @@
           ],
           [
             {
-              "text": "Increase the health of your orbs",
+              "text": "Increase the health of your orbs from",
               "color": "#AAAAAA"
             }
           ],
           [
-            {
-              "text": "from ",
-              "color": "#AAAAAA"
-            },
             {
               "text": "Ophanim",
               "underline": true,
@@ -8746,7 +8749,21 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+3000",
+              "text": "+10%",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": " and reduce the damage",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "they take when attacking by ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "-2%",
               "color": "#FFFFFF"
             },
             {
@@ -8758,7 +8775,7 @@
         "cost": 1,
         "willBlock": [],
         "blockedBy": [],
-        "requiredAbility": "Resilient Light",
+        "requiredAbility": null,
         "requiredArchetype": null,
         "requiredLevel": 0,
         "archetypeInfo": {
@@ -8771,13 +8788,13 @@
           "col": 0
         },
         "connections": [
-          68,
-          62,
-          65
+          67,
+          61,
+          64
         ]
       },
       {
-        "id": 62,
+        "id": 61,
         "name": "Devitalize",
         "formattedName": "§#f747c2ff§lDevitalize",
         "abilityTreeNodeType": "purpleAbilityLocked",
@@ -8931,10 +8948,10 @@
         "cost": 2,
         "willBlock": [],
         "blockedBy": [],
-        "requiredAbility": "Distortion",
+        "requiredAbility": null,
         "requiredArchetype": {
           "name": "Riftwalker",
-          "required": 3
+          "required": 1
         },
         "requiredLevel": 0,
         "archetypeInfo": {
@@ -8947,11 +8964,11 @@
           "col": 2
         },
         "connections": [
-          65
+          64
         ]
       },
       {
-        "id": 63,
+        "id": 62,
         "name": "Influx Shift",
         "formattedName": "§f§lInflux Shift",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -9009,13 +9026,13 @@
           "col": 4
         },
         "connections": [
-          62,
-          67,
-          66
+          61,
+          66,
+          65
         ]
       },
       {
-        "id": 64,
+        "id": 63,
         "name": "Larger Mana Bank III",
         "formattedName": "§f§lLarger Mana Bank III",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -9067,11 +9084,11 @@
           "col": 7
         },
         "connections": [
-          71
+          70
         ]
       },
       {
-        "id": 65,
+        "id": 64,
         "name": "Divination",
         "formattedName": "§#99e9ffff§lDivination",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -9138,7 +9155,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "-30% ",
+              "text": "-35% ",
               "color": "#FF5555"
             },
             {
@@ -9170,7 +9187,7 @@
               "color": "#555555"
             },
             {
-              "text": "-20%",
+              "text": "-25%",
               "color": "#555555"
             },
             {
@@ -9261,7 +9278,7 @@
         "connections": []
       },
       {
-        "id": 66,
+        "id": 65,
         "name": "Void Acceleration",
         "formattedName": "§#ffe14dff§lVoid Acceleration",
         "abilityTreeNodeType": "yellowAbilityLocked",
@@ -9284,12 +9301,6 @@
             },
             {
               "text": "\u0027s speed and increase its damage.",
-              "color": "#AAAAAA"
-            }
-          ],
-          [
-            {
-              "text": " ",
               "color": "#AAAAAA"
             }
           ],
@@ -9320,6 +9331,35 @@
           ],
           [
             {
+              "text": "Increase ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "Ophanim",
+              "underline": true,
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "\u0027s damage and increase its speed by ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "25%",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": ".",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": " ",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
               "text": "",
               "font": "common",
               "color": "#FF5555"
@@ -9337,7 +9377,7 @@
               "color": "#FFFFFF"
             },
             {
-              "text": "(of your DPS)",
+              "text": "(of your DPS, for Meteor)",
               "color": "#555555"
             }
           ],
@@ -9404,12 +9444,103 @@
               "text": ")",
               "color": "#555555"
             }
+          ],
+          [
+            {
+              "text": " ",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "",
+              "font": "common",
+              "color": "#FF5555"
+            },
+            {
+              "text": " ",
+              "color": "#FF5555"
+            },
+            {
+              "text": "Total Damage: ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "+40% ",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": "(of your DPS, for Ophanim)",
+              "color": "#555555"
+            }
+          ],
+          [
+            {
+              "text": "  ",
+              "color": "#AAAAAA",
+              "margin-left": "large"
+            },
+            {
+              "text": "(",
+              "color": "#555555"
+            },
+            {
+              "text": "",
+              "font": "common",
+              "color": "#FFAA00"
+            },
+            {
+              "text": " ",
+              "color": "#FFAA00"
+            },
+            {
+              "text": "Damage: ",
+              "color": "#555555"
+            },
+            {
+              "text": "+30%",
+              "color": "#555555"
+            },
+            {
+              "text": ")",
+              "color": "#555555"
+            }
+          ],
+          [
+            {
+              "text": "  ",
+              "color": "#AAAAAA",
+              "margin-left": "large"
+            },
+            {
+              "text": "(",
+              "color": "#555555"
+            },
+            {
+              "text": "",
+              "font": "common",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": " ",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": "Air: ",
+              "color": "#555555"
+            },
+            {
+              "text": "+10%",
+              "color": "#555555"
+            },
+            {
+              "text": ")",
+              "color": "#555555"
+            }
           ]
         ],
         "cost": 1,
-        "willBlock": [
-          "Ophanim"
-        ],
+        "willBlock": [],
         "blockedBy": [],
         "requiredAbility": "Meteor",
         "requiredArchetype": null,
@@ -9423,7 +9554,7 @@
         "connections": []
       },
       {
-        "id": 67,
+        "id": 66,
         "name": "Riftbound",
         "formattedName": "§#ff4545ff§lRiftbound",
         "abilityTreeNodeType": "redAbilityLocked",
@@ -9600,13 +9731,13 @@
           "col": 4
         },
         "connections": [
-          69,
-          75,
-          70
+          68,
+          74,
+          69
         ]
       },
       {
-        "id": 68,
+        "id": 67,
         "name": "Sunflare",
         "formattedName": "§#ff4545ff§lSunflare",
         "abilityTreeNodeType": "redAbilityLocked",
@@ -9830,13 +9961,13 @@
           "col": 0
         },
         "connections": [
-          74,
-          69,
-          72
+          73,
+          68,
+          71
         ]
       },
       {
-        "id": 69,
+        "id": 68,
         "name": "Cheaper Heal II",
         "formattedName": "§f§lCheaper Heal II",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -9901,11 +10032,11 @@
           "col": 3
         },
         "connections": [
-          72
+          71
         ]
       },
       {
-        "id": 70,
+        "id": 69,
         "name": "Manastorm",
         "formattedName": "§#f747c2ff§lManastorm",
         "abilityTreeNodeType": "purpleAbilityLocked",
@@ -9974,11 +10105,11 @@
           "col": 5
         },
         "connections": [
-          71
+          70
         ]
       },
       {
-        "id": 71,
+        "id": 70,
         "name": "Judrajim",
         "formattedName": "§#ff4545ff§lJudrajim",
         "abilityTreeNodeType": "redAbilityLocked",
@@ -10262,12 +10393,12 @@
           "col": 7
         },
         "connections": [
-          76,
-          73
+          75,
+          72
         ]
       },
       {
-        "id": 72,
+        "id": 71,
         "name": "Halo",
         "formattedName": "§f§lHalo",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -10326,7 +10457,7 @@
         "connections": []
       },
       {
-        "id": 73,
+        "id": 72,
         "name": "Memory Recollection",
         "formattedName": "§f§lMemory Recollection",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -10372,7 +10503,7 @@
         "connections": []
       },
       {
-        "id": 74,
+        "id": 73,
         "name": "Interweave",
         "formattedName": "§#f747c2ff§lInterweave",
         "abilityTreeNodeType": "purpleAbilityLocked",
@@ -10485,12 +10616,12 @@
           "col": 0
         },
         "connections": [
-          79,
-          77
+          78,
+          76
         ]
       },
       {
-        "id": 75,
+        "id": 74,
         "name": "Time Vortex",
         "formattedName": "§#99e9ffff§lTime Vortex",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -10646,14 +10777,14 @@
           "col": 4
         },
         "connections": [
+          80,
           81,
-          82,
-          76,
-          78
+          75,
+          77
         ]
       },
       {
-        "id": 76,
+        "id": 75,
         "name": "Arcane Overflow",
         "formattedName": "§#99e9ffff§lArcane Overflow",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -10701,13 +10832,13 @@
           "col": 7
         },
         "connections": [
-          78,
-          82,
-          83
+          77,
+          81,
+          82
         ]
       },
       {
-        "id": 77,
+        "id": 76,
         "name": "Gospel of Light",
         "formattedName": "§#ffe14dff§lGospel of Light",
         "abilityTreeNodeType": "yellowAbilityLocked",
@@ -10780,7 +10911,7 @@
         "connections": []
       },
       {
-        "id": 78,
+        "id": 77,
         "name": "Blitz",
         "formattedName": "§#ffe14dff§lBlitz",
         "abilityTreeNodeType": "yellowAbilityLocked",
@@ -11018,7 +11149,7 @@
         "connections": []
       },
       {
-        "id": 79,
+        "id": 78,
         "name": "Crystallize",
         "formattedName": "§#99e9ffff§lCrystallize",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -11342,12 +11473,12 @@
           "col": 0
         },
         "connections": [
-          84,
-          80
+          83,
+          79
         ]
       },
       {
-        "id": 80,
+        "id": 79,
         "name": "Gleam",
         "formattedName": "§f§lGleam",
         "abilityTreeNodeType": "whiteAbilityLocked",
@@ -11480,11 +11611,11 @@
           "col": 1
         },
         "connections": [
-          86
+          85
         ]
       },
       {
-        "id": 81,
+        "id": 80,
         "name": "Portal to the Beyond",
         "formattedName": "§#99e9ffff§lPortal to the Beyond",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -11748,12 +11879,12 @@
           "col": 3
         },
         "connections": [
-          82,
-          88
+          81,
+          87
         ]
       },
       {
-        "id": 82,
+        "id": 81,
         "name": "Paradox",
         "formattedName": "§#99e9ffff§lParadox",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -11882,11 +12013,11 @@
           "col": 5
         },
         "connections": [
-          88
+          87
         ]
       },
       {
-        "id": 83,
+        "id": 82,
         "name": "Induced Instability",
         "formattedName": "§#99e9ffff§lInduced Instability",
         "abilityTreeNodeType": "blueAbilityLocked",
@@ -11995,12 +12126,12 @@
           "col": 8
         },
         "connections": [
-          85,
-          87
+          84,
+          86
         ]
       },
       {
-        "id": 84,
+        "id": 83,
         "name": "Diffraction",
         "formattedName": "§#ffe14dff§lDiffraction",
         "abilityTreeNodeType": "yellowAbilityLocked",
@@ -12100,7 +12231,7 @@
         "connections": []
       },
       {
-        "id": 85,
+        "id": 84,
         "name": "Thunderstorm",
         "formattedName": "§#f747c2ff§lThunderstorm",
         "abilityTreeNodeType": "purpleAbilityLocked",
@@ -12293,7 +12424,7 @@
         "connections": []
       },
       {
-        "id": 86,
+        "id": 85,
         "name": "Dawn",
         "formattedName": "§#ac22acff§lDawn",
         "abilityTreeNodeType": "lightbenderUltimateLocked",
@@ -12582,7 +12713,7 @@
         "connections": []
       },
       {
-        "id": 87,
+        "id": 86,
         "name": "Tangled Origin",
         "formattedName": "§#ac22acff§lTangled Origin",
         "abilityTreeNodeType": "arcanistUltimateLocked",
@@ -13012,7 +13143,7 @@
         "connections": []
       },
       {
-        "id": 88,
+        "id": 87,
         "name": "Gravitational Collapse",
         "formattedName": "§#ac22acff§lGravitational Collapse",
         "abilityTreeNodeType": "riftwalkerUltimateLocked",
@@ -13808,7 +13939,7 @@
           ],
           [
             {
-              "text": "will shatter its heart and deal additional damage.",
+              "text": "will deal additional damage.",
               "color": "#AAAAAA"
             }
           ],
@@ -14233,7 +14364,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "40% ",
+              "text": "45% ",
               "color": "#FFFFFF"
             },
             {
@@ -14265,7 +14396,7 @@
               "color": "#555555"
             },
             {
-              "text": "35%",
+              "text": "40%",
               "color": "#555555"
             },
             {
@@ -14456,25 +14587,39 @@
           ],
           [
             {
-              "text": "Forms a shield around you that slightly reduces",
+              "text": "Forms a shield around you that reduces the",
               "color": "#AAAAAA"
             }
           ],
           [
             {
-              "text": "the damage you take. Being hit will consume one",
+              "text": "damage you take and pushes enemies away.",
               "color": "#AAAAAA"
             }
           ],
           [
             {
-              "text": "charge of the shield. Enemies that get too close",
+              "text": " ",
               "color": "#AAAAAA"
             }
           ],
           [
             {
-              "text": "will take damage and be knocked away. (3 charges)",
+              "text": "Starts with ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "3 ",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": "charges and loses a charge",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "when getting hit or pushing enemies.",
               "color": "#AAAAAA"
             }
           ],
@@ -16279,8 +16424,7 @@
         "cost": 2,
         "willBlock": [
           "Transience",
-          "Windstorm",
-          "Arrow Hurricane"
+          "Windstorm"
         ],
         "blockedBy": [],
         "requiredAbility": "Arrow Storm",
@@ -16355,17 +16499,27 @@
               "color": "#FFFFFF"
             },
             {
-              "text": " ammunition. ",
+              "text": " ammunition. Recasts add ammo, up to ",
               "color": "#AAAAAA"
             },
             {
-              "text": "(Arrow Shield will no longer",
+              "text": "20",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": ".",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "(Arrow Shield will no longer pushes",
               "color": "#555555"
             }
           ],
           [
             {
-              "text": "push enemies away or provide resistance)",
+              "text": "enemies away or provide resistance)",
               "color": "#555555"
             }
           ],
@@ -16390,7 +16544,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "40% ",
+              "text": "50% ",
               "color": "#FFFFFF"
             },
             {
@@ -16422,7 +16576,7 @@
               "color": "#555555"
             },
             {
-              "text": "30%",
+              "text": "35%",
               "color": "#555555"
             },
             {
@@ -16454,7 +16608,7 @@
               "color": "#555555"
             },
             {
-              "text": "10%",
+              "text": "15%",
               "color": "#555555"
             },
             {
@@ -16845,6 +16999,52 @@
           ],
           [
             {
+              "text": "Your spells, sharpshooter abilities,",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "and ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "Main Attacks",
+              "underline": true,
+              "color": "#AAAAAA"
+            },
+            {
+              "text": " deal more damage",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "for each ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "Focus ",
+              "color": "#55FFFF"
+            },
+            {
+              "text": "",
+              "font": "common",
+              "color": "#FFFF55"
+            },
+            {
+              "text": " you have.",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": " ",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
               "text": "",
               "font": "common",
               "color": "#FF5555"
@@ -16887,9 +17087,7 @@
           ]
         ],
         "cost": 2,
-        "willBlock": [
-          "Beast Lore"
-        ],
+        "willBlock": [],
         "blockedBy": [],
         "requiredAbility": null,
         "requiredArchetype": {
@@ -16957,7 +17155,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "2s",
+              "text": "1.5s",
               "color": "#FFFFFF"
             }
           ]
@@ -17903,7 +18101,26 @@
           ],
           [
             {
-              "text": "Your ",
+              "text": "Patient Hunter",
+              "underline": true,
+              "color": "#AAAAAA"
+            },
+            {
+              "text": " is ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "1.5x",
+              "color": "#FFFFFF"
+            },
+            {
+              "text": " as effective and",
+              "color": "#AAAAAA"
+            }
+          ],
+          [
+            {
+              "text": "prevents your ",
               "color": "#AAAAAA"
             },
             {
@@ -17911,28 +18128,13 @@
               "color": "#55FFFF"
             },
             {
-              "text": " will not be triggered by",
+              "text": " from being",
               "color": "#AAAAAA"
             }
           ],
           [
             {
-              "text": "enemies until ",
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "Patient Hunter",
-              "underline": true,
-              "color": "#AAAAAA"
-            },
-            {
-              "text": " is fully charged",
-              "color": "#AAAAAA"
-            }
-          ],
-          [
-            {
-              "text": "and will not get replaced by new ones.",
+              "text": "triggered by enemies until it\u0027s fully charged.",
               "color": "#AAAAAA"
             }
           ],
@@ -17959,13 +18161,13 @@
               "color": "#AAAAAA"
             },
             {
-              "text": " while sneaking to",
+              "text": " while sneaking to detonate",
               "color": "#AAAAAA"
             }
           ],
           [
             {
-              "text": "detonate all ",
+              "text": "all ",
               "color": "#AAAAAA"
             },
             {
@@ -17973,7 +18175,17 @@
               "color": "#55FFFF"
             },
             {
-              "text": " inside of it.",
+              "text": " inside of it. ",
+              "color": "#AAAAAA"
+            },
+            {
+              "text": "Explosive Traps",
+              "color": "#55FFFF"
+            }
+          ],
+          [
+            {
+              "text": "within range do not get replaced by new ones.",
               "color": "#AAAAAA"
             }
           ],
@@ -17981,25 +18193,6 @@
             {
               "text": " ",
               "color": "#AAAAAA"
-            }
-          ],
-          [
-            {
-              "text": "",
-              "font": "common",
-              "color": "#FF55FF"
-            },
-            {
-              "text": " ",
-              "color": "#FF55FF"
-            },
-            {
-              "text": "Trap Duration: ",
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "-10s",
-              "color": "#FF5555"
             }
           ],
           [
@@ -18036,7 +18229,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "6 Blocks ",
+              "text": "8 Blocks ",
               "color": "#FFFFFF"
             },
             {
@@ -18341,7 +18534,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "-10% ",
+              "text": "-13% ",
               "color": "#FF5555"
             },
             {
@@ -18373,7 +18566,7 @@
               "color": "#555555"
             },
             {
-              "text": "-9%",
+              "text": "-12%",
               "color": "#555555"
             },
             {
@@ -19224,7 +19417,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "25",
+              "text": "32",
               "color": "#FFFFFF"
             }
           ],
@@ -19236,7 +19429,7 @@
           ],
           [
             {
-              "text": "(Each enemy can only be hit by three shrapnel)",
+              "text": "(Each enemy can only be hit by four shrapnel)",
               "color": "#555555"
             }
           ],
@@ -19851,28 +20044,25 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+8",
+              "text": "+5",
               "color": "#FFFFFF"
             },
             {
-              "text": " additional ammunition.",
+              "text": " additional ammunition",
               "color": "#AAAAAA"
             }
           ],
           [
             {
-              "text": "Whenever you cast a spell, your ",
+              "text": "and ",
               "color": "#AAAAAA"
             },
             {
-              "text": "Guardian Angels",
-              "underline": true,
-              "color": "#AAAAAA"
-            }
-          ],
-          [
+              "text": "+10",
+              "color": "#FFFFFF"
+            },
             {
-              "text": "become briefly empowered.",
+              "text": " maximum ammunition.",
               "color": "#AAAAAA"
             }
           ],
@@ -19911,7 +20101,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": " is active",
+              "text": " is active.",
               "color": "#AAAAAA"
             }
           ],
@@ -19937,7 +20127,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+25%",
+              "text": "+35%",
               "color": "#FFFFFF"
             },
             {
@@ -20798,7 +20988,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "400% ",
+              "text": "600% ",
               "color": "#FFFFFF"
             },
             {
@@ -20830,7 +21020,7 @@
               "color": "#555555"
             },
             {
-              "text": "335%",
+              "text": "470%",
               "color": "#555555"
             },
             {
@@ -20862,7 +21052,7 @@
               "color": "#555555"
             },
             {
-              "text": "65%",
+              "text": "130%",
               "color": "#555555"
             },
             {
@@ -20995,7 +21185,7 @@
               "color": "#FFFFFF"
             },
             {
-              "text": "(Circle-Shaped)",
+              "text": "\u003e(Circle-Shaped)",
               "color": "#AAAAAA"
             }
           ],
@@ -21516,7 +21706,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "40% ",
+              "text": "50% ",
               "color": "#FFFFFF"
             },
             {
@@ -21548,7 +21738,7 @@
               "color": "#555555"
             },
             {
-              "text": "40%",
+              "text": "50%",
               "color": "#555555"
             },
             {
@@ -21571,7 +21761,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "15s",
+              "text": "40s",
               "color": "#FFFFFF"
             }
           ],
@@ -22167,7 +22357,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+30% ",
+              "text": "+35% ",
               "color": "#FFFFFF"
             },
             {
@@ -22208,7 +22398,7 @@
               "color": "#555555"
             },
             {
-              "text": "+25%",
+              "text": "+30%",
               "color": "#555555"
             },
             {
@@ -22283,7 +22473,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+3% ",
+              "text": "+4% ",
               "color": "#FFFFFF"
             },
             {
@@ -22324,7 +22514,7 @@
               "color": "#555555"
             },
             {
-              "text": "+3%",
+              "text": "+4%",
               "color": "#555555"
             },
             {
@@ -22710,9 +22900,7 @@
           ]
         ],
         "cost": 2,
-        "willBlock": [
-          "Phantom Ray"
-        ],
+        "willBlock": [],
         "blockedBy": [],
         "requiredAbility": "Windstorm",
         "requiredArchetype": {
@@ -22916,9 +23104,7 @@
           ]
         ],
         "cost": 1,
-        "willBlock": [
-          "Focus"
-        ],
+        "willBlock": [],
         "blockedBy": [],
         "requiredAbility": "Call of the Hound",
         "requiredArchetype": {
@@ -23278,7 +23464,7 @@
               "color": "#FFFFFF"
             },
             {
-              "text": "Damage: ",
+              "text": "Air: ",
               "color": "#555555"
             },
             {
@@ -23906,11 +24092,11 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+20% ",
+              "text": "+30% ",
               "color": "#FFFFFF"
             },
             {
-              "text": "Damage Bonus to Pets",
+              "text": "Damage Bonus to Beasts",
               "color": "#AAAAAA"
             }
           ]
@@ -23919,10 +24105,7 @@
         "willBlock": [],
         "blockedBy": [],
         "requiredAbility": "Arrow Storm",
-        "requiredArchetype": {
-          "name": "Trapper",
-          "required": 3
-        },
+        "requiredArchetype": null,
         "requiredLevel": 0,
         "archetypeInfo": {
           "archetype": "Trapper",
@@ -24144,8 +24327,8 @@
       {
         "id": 83,
         "name": "Garrote",
-        "formattedName": "§#f747c2ff§lGarrote",
-        "abilityTreeNodeType": "purpleAbilityLocked",
+        "formattedName": "§#ffe14dff§lGarrote",
+        "abilityTreeNodeType": "yellowAbilityLocked",
         "description": [
           [],
           [
@@ -24154,7 +24337,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "100%",
+              "text": "50%",
               "color": "#FFFFFF"
             },
             {
@@ -24202,7 +24385,7 @@
             }
           ]
         ],
-        "cost": 2,
+        "cost": 1,
         "willBlock": [],
         "blockedBy": [],
         "requiredAbility": "Tangled Traps",
@@ -24517,7 +24700,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+8% ",
+              "text": "+3% ",
               "color": "#FFFFFF"
             },
             {
@@ -24549,7 +24732,7 @@
               "color": "#555555"
             },
             {
-              "text": "+6%",
+              "text": "+1%",
               "color": "#555555"
             },
             {
@@ -24905,8 +25088,8 @@
       },
       {
         "id": 88,
-        "name": "Sniffer Dog",
-        "formattedName": "§#f747c2ff§lSniffer Dog",
+        "name": "Sniffer Dogs",
+        "formattedName": "§#f747c2ff§lSniffer Dogs",
         "abilityTreeNodeType": "purpleAbilityLocked",
         "description": [
           [],
@@ -24916,33 +25099,21 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "Hound",
+              "text": "Hounds",
               "color": "#55FFFF"
             },
             {
-              "text": " has a ",
+              "text": " dig up ",
               "color": "#AAAAAA"
             },
             {
-              "text": "15%",
-              "color": "#FFFFFF"
-            },
-            {
-              "text": " chance to",
-              "color": "#AAAAAA"
+              "text": "Explosive Traps",
+              "color": "#55FFFF"
             }
           ],
           [
             {
-              "text": "dig up a ",
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "Trap",
-              "color": "#55FFFF"
-            },
-            {
-              "text": " when attacking enemies.",
+              "text": "when attacking enemies.",
               "color": "#AAAAAA"
             }
           ],
@@ -24962,7 +25133,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "1s",
+              "text": "1.5s",
               "color": "#FFFFFF"
             }
           ]
@@ -25210,7 +25381,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "65% ",
+              "text": "80% ",
               "color": "#FFFFFF"
             },
             {
@@ -25251,7 +25422,7 @@
               "color": "#555555"
             },
             {
-              "text": "45%",
+              "text": "55%",
               "color": "#555555"
             },
             {
@@ -25283,7 +25454,7 @@
               "color": "#555555"
             },
             {
-              "text": "20%",
+              "text": "25%",
               "color": "#555555"
             },
             {
@@ -25307,7 +25478,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "25% ",
+              "text": "35% ",
               "color": "#FFFFFF"
             },
             {
@@ -25348,7 +25519,7 @@
               "color": "#555555"
             },
             {
-              "text": "15%",
+              "text": "20%",
               "color": "#555555"
             },
             {
@@ -25380,7 +25551,7 @@
               "color": "#555555"
             },
             {
-              "text": "10%",
+              "text": "15%",
               "color": "#555555"
             },
             {
@@ -25395,7 +25566,7 @@
         "requiredAbility": null,
         "requiredArchetype": {
           "name": "Boltslinger",
-          "required": 5
+          "required": 7
         },
         "requiredLevel": 0,
         "archetypeInfo": {
@@ -31641,7 +31812,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "5% ",
+              "text": "4% ",
               "color": "#FFFFFF"
             },
             {
@@ -32792,7 +32963,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "375% ",
+              "text": "325% ",
               "color": "#FFFFFF"
             },
             {
@@ -32824,7 +32995,7 @@
               "color": "#555555"
             },
             {
-              "text": "285%",
+              "text": "255%",
               "color": "#555555"
             },
             {
@@ -32856,7 +33027,7 @@
               "color": "#555555"
             },
             {
-              "text": "50%",
+              "text": "40%",
               "color": "#555555"
             },
             {
@@ -32888,7 +33059,7 @@
               "color": "#555555"
             },
             {
-              "text": "40%",
+              "text": "30%",
               "color": "#555555"
             },
             {
@@ -33090,7 +33261,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -33753,7 +33925,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -35602,7 +35775,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -36619,7 +36793,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "+250% ",
+              "text": "+230% ",
               "color": "#FFFFFF"
             },
             {
@@ -36651,7 +36825,7 @@
               "color": "#555555"
             },
             {
-              "text": "+200%",
+              "text": "+190%",
               "color": "#555555"
             },
             {
@@ -36683,7 +36857,7 @@
               "color": "#555555"
             },
             {
-              "text": "+25%",
+              "text": "+20%",
               "color": "#555555"
             },
             {
@@ -36715,7 +36889,7 @@
               "color": "#555555"
             },
             {
-              "text": "+25%",
+              "text": "+20%",
               "color": "#555555"
             },
             {
@@ -36918,7 +37092,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "50% ",
+              "text": "{resistance}% ",
               "color": "#FFFFFF"
             },
             {
@@ -37913,12 +38087,12 @@
           [
             {
               "text": "(Damage is dealt as ",
-              "color": "#AAAAAA"
+              "color": "#555555"
             },
             {
               "text": "Main Attack Damage",
               "underline": true,
-              "color": "#AAAAAA"
+              "color": "#555555"
             },
             {
               "text": ")",
@@ -38352,6 +38526,7 @@
             },
             {
               "text": "to summon a beam ",
+              "bold": true,
               "color": "#AAAAAA"
             }
           ],
@@ -38396,7 +38571,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "400% ",
+              "text": "350% ",
               "color": "#FFFFFF"
             },
             {
@@ -38428,7 +38603,7 @@
               "color": "#555555"
             },
             {
-              "text": "280%",
+              "text": "250%",
               "color": "#555555"
             },
             {
@@ -38460,7 +38635,7 @@
               "color": "#555555"
             },
             {
-              "text": "60%",
+              "text": "50%",
               "color": "#555555"
             },
             {
@@ -38492,7 +38667,7 @@
               "color": "#555555"
             },
             {
-              "text": "60%",
+              "text": "50%",
               "color": "#555555"
             },
             {
@@ -39765,7 +39940,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "12 Blocks ",
+              "text": "10 Blocks ",
               "color": "#FFFFFF"
             },
             {
@@ -39796,7 +39971,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -43125,7 +43301,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -43565,8 +43742,8 @@
       {
         "id": 27,
         "name": "Wall of Smoke",
-        "formattedName": "§#f747c2ff§lWall of Smoke",
-        "abilityTreeNodeType": "purpleAbilityLocked",
+        "formattedName": "§#ffe14dff§lWall of Smoke",
+        "abilityTreeNodeType": "yellowAbilityLocked",
         "description": [
           [
             {
@@ -43655,7 +43832,7 @@
             }
           ]
         ],
-        "cost": 2,
+        "cost": 1,
         "willBlock": [
           "Duplicity"
         ],
@@ -47977,7 +48154,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#FF5555"
             },
             {
@@ -55946,7 +56124,12 @@
           [],
           [
             {
-              "text": "⚔ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF5555"
+            },
+            {
+              "text": " ",
               "color": "#FF5555"
             },
             {
@@ -55972,7 +56155,12 @@
               "color": "#555555"
             },
             {
-              "text": "✣ ",
+              "text": "",
+              "font": "common",
+              "color": "#FFAA00"
+            },
+            {
+              "text": " ",
               "color": "#FFAA00"
             },
             {
@@ -55990,7 +56178,8 @@
               "color": "#555555"
             },
             {
-              "text": "✦ ",
+              "text": "",
+              "font": "common",
               "color": "#FFFF55"
             },
             {
@@ -56000,7 +56189,12 @@
           ],
           [
             {
-              "text": "➼ ",
+              "text": "",
+              "font": "common",
+              "color": "#00AA00"
+            },
+            {
+              "text": " ",
               "color": "#00AA00"
             },
             {
@@ -57259,7 +57453,12 @@
           [],
           [
             {
-              "text": "⚔ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF5555"
+            },
+            {
+              "text": " ",
               "color": "#FF5555"
             },
             {
@@ -57285,7 +57484,12 @@
               "color": "#555555"
             },
             {
-              "text": "✣ ",
+              "text": "",
+              "font": "common",
+              "color": "#FFAA00"
+            },
+            {
+              "text": " ",
               "color": "#FFAA00"
             },
             {
@@ -57303,7 +57507,8 @@
               "color": "#555555"
             },
             {
-              "text": "✦ ",
+              "text": "",
+              "font": "common",
               "color": "#FFFF55"
             },
             {
@@ -57313,7 +57518,12 @@
           ],
           [
             {
-              "text": "➼ ",
+              "text": "",
+              "font": "common",
+              "color": "#00AA00"
+            },
+            {
+              "text": " ",
               "color": "#00AA00"
             },
             {
@@ -57327,7 +57537,12 @@
           ],
           [
             {
-              "text": "☀ ",
+              "text": "",
+              "font": "common",
+              "color": "#00AAAA"
+            },
+            {
+              "text": " ",
               "color": "#00AAAA"
             },
             {
@@ -57345,7 +57560,12 @@
           ],
           [
             {
-              "text": "⌛ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF55FF"
+            },
+            {
+              "text": " ",
               "color": "#FF55FF"
             },
             {
@@ -58560,7 +58780,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -59733,7 +59954,8 @@
               "color": "#55FFFF"
             },
             {
-              "text": " "
+              "text": " ",
+              "color": "#AAAAAA"
             },
             {
               "text": "",
@@ -59763,7 +59985,8 @@
               "color": "#55FFFF"
             },
             {
-              "text": " "
+              "text": " ",
+              "color": "#AAAAAA"
             },
             {
               "text": "",
@@ -60328,7 +60551,12 @@
           ],
           [
             {
-              "text": "⌛ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF55FF"
+            },
+            {
+              "text": " ",
               "color": "#FF55FF"
             },
             {
@@ -60695,7 +60923,8 @@
               "color": "#55FFFF"
             },
             {
-              "text": " "
+              "text": " ",
+              "color": "#AAAAAA"
             },
             {
               "text": "",
@@ -60738,7 +60967,8 @@
               "color": "#55FFFF"
             },
             {
-              "text": " "
+              "text": " ",
+              "color": "#AAAAAA"
             },
             {
               "text": "",
@@ -60746,7 +60976,8 @@
               "color": "#F93131"
             },
             {
-              "text": " "
+              "text": " ",
+              "color": "#AAAAAA"
             },
             {
               "text": "consumed.",
@@ -61138,7 +61369,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -61209,7 +61441,8 @@
               "color": "#55FFFF"
             },
             {
-              "text": " "
+              "text": " ",
+              "color": "#FFFFFF"
             },
             {
               "text": "on hit enemies",
@@ -61303,7 +61536,12 @@
           [],
           [
             {
-              "text": "⚔ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF5555"
+            },
+            {
+              "text": " ",
               "color": "#FF5555"
             },
             {
@@ -61329,7 +61567,12 @@
               "color": "#555555"
             },
             {
-              "text": "✣ ",
+              "text": "",
+              "font": "common",
+              "color": "#FFAA00"
+            },
+            {
+              "text": " ",
               "color": "#FFAA00"
             },
             {
@@ -61347,7 +61590,8 @@
               "color": "#555555"
             },
             {
-              "text": "✦ ",
+              "text": "",
+              "font": "common",
               "color": "#FFFF55"
             },
             {
@@ -61357,7 +61601,12 @@
           ],
           [
             {
-              "text": "☀ ",
+              "text": "",
+              "font": "common",
+              "color": "#00AAAA"
+            },
+            {
+              "text": " ",
               "color": "#00AAAA"
             },
             {
@@ -61523,7 +61772,12 @@
           [],
           [
             {
-              "text": "⚔ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF5555"
+            },
+            {
+              "text": " ",
               "color": "#FF5555"
             },
             {
@@ -61531,7 +61785,7 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "30% ",
+              "text": "40% ",
               "color": "#FFFFFF"
             },
             {
@@ -61555,11 +61809,16 @@
               "color": "#555555"
             },
             {
-              "text": "✣ ",
+              "text": "",
+              "font": "common",
               "color": "#FFAA00"
             },
             {
-              "text": "Damage: 30%)",
+              "text": " ",
+              "color": "#FFAA00"
+            },
+            {
+              "text": "Damage: 40%)",
               "color": "#555555"
             }
           ]
@@ -61642,7 +61901,8 @@
               "color": "#AAAAAA"
             },
             {
-              "text": "⚔",
+              "text": "",
+              "font": "common",
               "color": "#55FF55"
             },
             {
@@ -62678,7 +62938,12 @@
           [],
           [
             {
-              "text": "⌛ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF55FF"
+            },
+            {
+              "text": " ",
               "color": "#FF55FF"
             },
             {
@@ -62764,8 +63029,12 @@
               "color": "#FFFFFF"
             },
             {
-              "text": ".",
+              "text": ". ",
               "color": "#AAAAAA"
+            },
+            {
+              "text": "(Max 6s)",
+              "color": "#555555"
             }
           ],
           [],
@@ -63827,7 +64096,7 @@
             },
             {
               "text": " ",
-              "color": "#99E9FF"
+              "color": "#AAAAAA"
             },
             {
               "text": "Static",
@@ -64873,7 +65142,12 @@
           [],
           [
             {
-              "text": "⚔ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF5555"
+            },
+            {
+              "text": " ",
               "color": "#FF5555"
             },
             {
@@ -64899,7 +65173,12 @@
               "color": "#555555"
             },
             {
-              "text": "✣ ",
+              "text": "",
+              "font": "common",
+              "color": "#FFAA00"
+            },
+            {
+              "text": " ",
               "color": "#FFAA00"
             },
             {
@@ -64917,7 +65196,12 @@
               "color": "#555555"
             },
             {
-              "text": "✹ ",
+              "text": "",
+              "font": "common",
+              "color": "#FF5555"
+            },
+            {
+              "text": " ",
               "color": "#FF5555"
             },
             {
@@ -65287,25 +65571,6 @@
             },
             {
               "text": "Duration: ",
-              "color": "#AAAAAA"
-            },
-            {
-              "text": "10s",
-              "color": "#FFFFFF"
-            }
-          ],
-          [
-            {
-              "text": "",
-              "font": "common",
-              "color": "#4DFFC3"
-            },
-            {
-              "text": " ",
-              "color": "#4DFFC3"
-            },
-            {
-              "text": "Cooldown: ",
               "color": "#AAAAAA"
             },
             {
@@ -66698,7 +66963,12 @@
           [],
           [
             {
-              "text": "➼ ",
+              "text": "",
+              "font": "common",
+              "color": "#00AA00"
+            },
+            {
+              "text": " ",
               "color": "#00AA00"
             },
             {
