@@ -2,39 +2,118 @@ name: Hash and Format urls.json
 
 on:
   workflow_dispatch:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
   merge_group:
     branches: [main]
   push:
     branches:
       - main
-        
+
+permissions:
+  contents: read
+
 jobs:
   hash-format:
-    if: '! github.event.pull_request.draft'
+    if: github.event_name == 'pull_request' || github.event_name == 'merge_group'
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source code
+      - name: Check out proposed merge
         uses: actions/checkout@v7
         with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          fetch-depth: ${{ github.event_name == 'pull_request' && 2 || 0 }}
+          persist-credentials: false
+
+      - name: Verify urls.json hashes and formatting
+        shell: bash
+        env:
+          HASH_SCRIPTS_REF: ${{ github.event.merge_group.base_sha || 'HEAD^1' }}
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path.cwd().resolve()
+          urls = root / 'Data-Storage/urls.json'
+          if urls.resolve() != urls or not urls.is_file():
+              raise SystemExit('Data-Storage/urls.json must be a regular file in the checkout')
+
+          for suffix in ('.tmp', '.tmp.formatted'):
+              temporary = urls.with_name(urls.name + suffix)
+              if temporary.exists() or temporary.is_symlink():
+                  raise SystemExit('The checkout contains a reserved urls.json temporary path')
+
+          entries = json.loads(urls.read_text(encoding='utf-8'))
+          if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
+              raise SystemExit('urls.json must contain an array of objects')
+
+          for entry in entries:
+              if 'md5' not in entry:
+                  continue
+              path = entry.get('path')
+              if not isinstance(path, str) or not path or any(ord(char) < 32 or ord(char) == 127 for char in path):
+                  raise SystemExit('Each hashed entry must have a valid relative file path')
+              relative = Path(path)
+              resolved = (root / relative).resolve()
+              if relative.is_absolute() or not resolved.is_relative_to(root) or resolved.is_relative_to(root / '.git'):
+                  raise SystemExit('Hash inputs must resolve to files inside the checkout, outside .git')
+              if not resolved.is_file():
+                  raise SystemExit(f'Hash input is missing or is not a regular file: {path}')
+          PY
+
+          # Run the base branch's scripts against the proposed merge's data.
+          tools=$(mktemp -d "$PWD/.url-scripts.XXXXXX")
+          git show "$HASH_SCRIPTS_REF:Utils/hash_urls.sh" > "$tools/hash_urls.sh"
+          git show "$HASH_SCRIPTS_REF:Utils/format_urls.sh" > "$tools/format_urls.sh"
+          cp Data-Storage/urls.json "$tools/urls.json"
+          bash -e -o pipefail "$tools/hash_urls.sh"
+          bash -e -o pipefail "$tools/format_urls.sh"
+
+          if ! cmp -s "$tools/urls.json" Data-Storage/urls.json; then
+            echo '::error file=Data-Storage/urls.json::Hashes or formatting are stale. Run bash ./Utils/hash_urls.sh and bash ./Utils/format_urls.sh, then commit and push the updated urls.json.'
+            exit 1
+          fi
+
+  update-hashes:
+    if: >-
+      github.event_name == 'push' || github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'pull_request' && !github.event.pull_request.draft &&
+       github.event.pull_request.head.repo.id == github.event.repository.id)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check PR author's repository access
+        if: github.event_name == 'pull_request'
+        id: author-access
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          permission=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$PR_AUTHOR/permission" --jq .permission)
+          case "$permission" in
+            admin|write) echo 'can-write=true' >> "$GITHUB_OUTPUT" ;;
+            *) echo 'Skipping hash updates because the PR author lacks repository write access' ;;
+          esac
+
+      - name: Check out source code
+        if: github.event_name != 'pull_request' || steps.author-access.outputs.can-write == 'true'
+        uses: actions/checkout@v7
+        with:
           token: ${{ secrets.PRIVATE_TOKEN }}
-          ref: ${{ github.head_ref }}
+          ref: ${{ github.head_ref && format('refs/heads/{0}', github.head_ref) || '' }}
           fetch-depth: 0
 
-      - name: Hash urls.json
+      - name: Hash and format urls.json
+        if: github.event_name != 'pull_request' || steps.author-access.outputs.can-write == 'true'
         run: |
           chmod +x ./Utils/hash_urls.sh
           ./Utils/hash_urls.sh
-
-      - name: Format urls.json
-        run: |
           chmod +x ./Utils/format_urls.sh
           ./Utils/format_urls.sh
-            
+
       - uses: stefanzweifel/git-auto-commit-action@v7
+        if: github.event_name != 'pull_request' || steps.author-access.outputs.can-write == 'true'
         with:
           commit_user_name: 'WynntilsBot'
           commit_user_email: 'admin@wynntils.com'
-          commit_message: 'ci: update urls.json hashes and formatting [skip ci]'
+          # Run PR checks on the generated commit as well.
+          commit_message: "ci: update urls.json hashes and formatting${{ github.event_name != 'pull_request' && ' [skip ci]' || '' }}"
