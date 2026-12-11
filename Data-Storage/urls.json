@@ -122,7 +122,7 @@
   },
   {
     "id": "dataStaticAbilitiesV2",
-    "md5": "0c5ba4fb6cca16ef9936c67a5cfccc64",
+    "md5": "c19ca2b740be6d9a07647a8ca0d3584d",
     "path": "Reference/abilities_v2.json",
     "url": "https://cdn.wynntils.com/static/Reference/abilities_v2.json"
   },
@@ -278,7 +278,7 @@
   },
   {
     "id": "dataStaticModelData",
-    "md5": "8cb8412124456bc4daea87f037821813",
+    "md5": "132bb547b1b4a5a8f5eff41c8ce83c7d",
     "path": "Data-Storage/model_data.json",
     "url": "https://cdn.wynntils.com/static/Data-Storage/model_data.json"
   },
