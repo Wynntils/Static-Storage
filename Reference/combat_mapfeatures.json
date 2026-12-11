@@ -3263,6 +3263,19 @@
     }
   },
   {
+    "featureId": "citadel-sweep",
+    "categoryId": "wynntils:content:time-trial",
+    "attributes": {
+      "label": "Citadel Sweep",
+      "level": 120
+    },
+    "location": {
+      "x": -1690,
+      "y": 179,
+      "z": -708
+    }
+  },
+  {
     "featureId": "dash-across-the-dunes",
     "categoryId": "wynntils:content:time-trial",
     "attributes": {
@@ -3351,6 +3364,19 @@
       "x": -1178,
       "y": 62,
       "z": -729
+    }
+  },
+  {
+    "featureId": "passing-past-pirates",
+    "categoryId": "wynntils:content:time-trial",
+    "attributes": {
+      "label": "Passing Past Pirates",
+      "level": 90
+    },
+    "location": {
+      "x": -613,
+      "y": 79,
+      "z": -3144
     }
   },
   {

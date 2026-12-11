@@ -146,13 +146,13 @@
   },
   {
     "id": "dataStaticCombatLocations",
-    "md5": "fabc7bf6de2e231a33500240fe85be12",
+    "md5": "fd16b51bd6ccba774525f34081e58294",
     "path": "Data-Storage/combat_locations.json",
     "url": "https://cdn.wynntils.com/static/Data-Storage/combat_locations.json"
   },
   {
     "id": "dataStaticCombatMapFeatures",
-    "md5": "d7b4c5943284f7d6b6e8da6c58516be1",
+    "md5": "25fe1178f27fc27c24f3f19bca21b1c0",
     "path": "Reference/combat_mapfeatures.json",
     "url": "https://cdn.wynntils.com/static/Reference/combat_mapfeatures.json"
   },
