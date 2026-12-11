@@ -26555,6 +26555,68 @@
     "tier": "TIER_2",
     "type": "ingredient"
   },
+  "Cursed Mandrake": {
+    "consumableOnlyIDs": {
+      "charges": 0,
+      "duration": -180
+    },
+    "emblem": "square",
+    "icon": {
+      "format": "attribute",
+      "value": {
+        "customModelData": {
+          "rangeDispatch": [
+            2341
+          ]
+        },
+        "id": "minecraft:potion",
+        "name": "ingredient.megaFern"
+      }
+    },
+    "identifications": {
+      "healingEfficiency": {
+        "max": -6,
+        "min": -8,
+        "raw": -8
+      },
+      "poison": {
+        "max": 1400,
+        "min": 1200,
+        "raw": 1200
+      },
+      "rawIntelligence": {
+        "max": -8,
+        "min": -10,
+        "raw": -10
+      }
+    },
+    "ingredientPositionModifiers": {
+      "above": 0,
+      "left": 0,
+      "notTouching": 0,
+      "right": 0,
+      "touching": 0,
+      "under": 0
+    },
+    "internalName": "Cursed Mandrake",
+    "itemOnlyIDs": {
+      "agilityRequirement": 0,
+      "defenceRequirement": 0,
+      "dexterityRequirement": 0,
+      "durabilityModifier": -161000,
+      "intelligenceRequirement": -20,
+      "strengthRequirement": 30
+    },
+    "requirements": {
+      "level": 108,
+      "skills": [
+        "armouring",
+        "alchemism"
+      ]
+    },
+    "tier": "TIER_3",
+    "type": "ingredient"
+  },
   "Cursed Venom Sac": {
     "consumableOnlyIDs": {
       "charges": 0,
@@ -60577,50 +60639,13 @@
       "charges": 0,
       "duration": 0
     },
-    "droppedBy": [
-      {
-        "coords": [
-          [
-            -1526,
-            120,
-            -1131,
-            20
-          ],
-          [
-            -1523,
-            121,
-            -1420,
-            15
-          ],
-          [
-            -1473,
-            120,
-            -1321,
-            15
-          ],
-          [
-            -1264,
-            85,
-            -1299,
-            5
-          ],
-          [
-            -1251,
-            81,
-            -1251,
-            7
-          ]
-        ],
-        "name": "Murex Mollusk"
-      }
-    ],
     "emblem": "square",
     "icon": {
       "format": "attribute",
       "value": {
         "customModelData": {
           "rangeDispatch": [
-            2201
+            2261
           ]
         },
         "id": "minecraft:potion",
@@ -133304,59 +133329,13 @@
       "charges": 0,
       "duration": -90
     },
-    "droppedBy": [
-      {
-        "coords": null,
-        "name": "Abyss Rukh"
-      },
-      {
-        "coords": null,
-        "name": "Abyss Rukh"
-      },
-      {
-        "coords": false,
-        "name": "Spectre of Emptiness "
-      },
-      {
-        "coords": false,
-        "name": "Spectre of Regret"
-      },
-      {
-        "coords": false,
-        "name": "Photophobic Devourer"
-      },
-      {
-        "coords": false,
-        "name": "Phantasm of Regret"
-      },
-      {
-        "coords": false,
-        "name": "Phantasm of Emptiness"
-      },
-      {
-        "coords": false,
-        "name": "Void Spirula"
-      },
-      {
-        "coords": false,
-        "name": "Crystal Guardian"
-      },
-      {
-        "coords": false,
-        "name": "Hollow Grovetender"
-      },
-      {
-        "coords": null,
-        "name": "Distorted Body"
-      }
-    ],
     "emblem": "square",
     "icon": {
       "format": "attribute",
       "value": {
         "customModelData": {
           "rangeDispatch": [
-            2662
+            2722
           ]
         },
         "id": "minecraft:potion",
