@@ -383,7 +383,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "+8",
+                "text": "+5",
                 "color": "#FFFFFF"
               },
               {
@@ -407,7 +407,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "+14",
+                "text": "+8",
                 "color": "#FFFFFF"
               },
               {
@@ -431,7 +431,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "+18",
+                "text": "+11",
                 "color": "#FFFFFF"
               },
               {
@@ -455,7 +455,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "+22",
+                "text": "+13",
                 "color": "#FFFFFF"
               },
               {
@@ -494,7 +494,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "Traps",
+                "text": "Explosive Traps",
                 "color": "#55FFFF"
               },
               {
@@ -521,7 +521,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "Traps",
+                "text": "Explosive Traps",
                 "color": "#55FFFF"
               },
               {
@@ -548,7 +548,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "Traps",
+                "text": "Explosive Traps",
                 "color": "#55FFFF"
               },
               {
@@ -1610,7 +1610,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "-0.25s",
+                "text": "-0.3s",
                 "color": "#FFFFFF"
               },
               {
@@ -1638,7 +1638,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "-0.35s",
+                "text": "-0.4s",
                 "color": "#FFFFFF"
               },
               {
@@ -1666,7 +1666,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "-0.4s",
+                "text": "-0.5s",
                 "color": "#FFFFFF"
               },
               {
@@ -2596,11 +2596,25 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "+4",
+                "text": "+3",
                 "color": "#FFFFFF"
               },
               {
-                "text": " ammunition.",
+                "text": " additional ammunition",
+                "color": "#AAAAAA"
+              }
+            ],
+            [
+              {
+                "text": "and ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "+6",
+                "color": "#FFFFFF"
+              },
+              {
+                "text": " maximum ammunition.",
                 "color": "#AAAAAA"
               }
             ]
@@ -2620,11 +2634,25 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "+7",
+                "text": "+5",
                 "color": "#FFFFFF"
               },
               {
-                "text": " ammunition.",
+                "text": " additional ammunition",
+                "color": "#AAAAAA"
+              }
+            ],
+            [
+              {
+                "text": "and ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "+10",
+                "color": "#FFFFFF"
+              },
+              {
+                "text": " maximum ammunition.",
                 "color": "#AAAAAA"
               }
             ]
@@ -2644,11 +2672,25 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "+9",
+                "text": "+7",
                 "color": "#FFFFFF"
               },
               {
-                "text": " ammunition.",
+                "text": " additional ammunition",
+                "color": "#AAAAAA"
+              }
+            ],
+            [
+              {
+                "text": "and ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "+14",
+                "color": "#FFFFFF"
+              },
+              {
+                "text": " maximum ammunition.",
                 "color": "#AAAAAA"
               }
             ]
@@ -8025,7 +8067,7 @@
               {
                 "text": "Mirror Image",
                 "underline": true,
-                "color": "#55FFFF"
+                "color": "#AAAAAA"
               },
               {
                 "text": ".",
@@ -8100,7 +8142,7 @@
               {
                 "text": "Mirror Image",
                 "underline": true,
-                "color": "#55FFFF"
+                "color": "#AAAAAA"
               },
               {
                 "text": ".",
@@ -13004,7 +13046,12 @@
             [],
             [
               {
-                "text": "⚔ ",
+                "text": "",
+                "font": "common",
+                "color": "#FF5555"
+              },
+              {
+                "text": " ",
                 "color": "#FF5555"
               },
               {
@@ -13030,7 +13077,12 @@
                 "color": "#555555"
               },
               {
-                "text": "✣ ",
+                "text": "",
+                "font": "common",
+                "color": "#FFAA00"
+              },
+              {
+                "text": " ",
                 "color": "#FFAA00"
               },
               {
@@ -13061,7 +13113,12 @@
             [],
             [
               {
-                "text": "⚔ ",
+                "text": "",
+                "font": "common",
+                "color": "#FF5555"
+              },
+              {
+                "text": " ",
                 "color": "#FF5555"
               },
               {
@@ -13087,7 +13144,12 @@
                 "color": "#555555"
               },
               {
-                "text": "✣ ",
+                "text": "",
+                "font": "common",
+                "color": "#FFAA00"
+              },
+              {
+                "text": " ",
                 "color": "#FFAA00"
               },
               {
@@ -13118,7 +13180,12 @@
             [],
             [
               {
-                "text": "⚔ ",
+                "text": "",
+                "font": "common",
+                "color": "#FF5555"
+              },
+              {
+                "text": " ",
                 "color": "#FF5555"
               },
               {
@@ -13144,7 +13211,12 @@
                 "color": "#555555"
               },
               {
-                "text": "✣ ",
+                "text": "",
+                "font": "common",
+                "color": "#FFAA00"
+              },
+              {
+                "text": " ",
                 "color": "#FFAA00"
               },
               {
@@ -13175,7 +13247,12 @@
             [],
             [
               {
-                "text": "⚔ ",
+                "text": "",
+                "font": "common",
+                "color": "#FF5555"
+              },
+              {
+                "text": " ",
                 "color": "#FF5555"
               },
               {
@@ -13201,7 +13278,12 @@
                 "color": "#555555"
               },
               {
-                "text": "✣ ",
+                "text": "",
+                "font": "common",
+                "color": "#FFAA00"
+              },
+              {
+                "text": " ",
                 "color": "#FFAA00"
               },
               {
@@ -17709,7 +17791,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "-0.75% ",
+                "text": "-0.5% ",
                 "color": "#FFFFFF"
               },
               {
@@ -17733,7 +17815,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "-1.5% ",
+                "text": "-0.8% ",
                 "color": "#FFFFFF"
               },
               {
@@ -17757,7 +17839,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "-2% ",
+                "text": "-1.2% ",
                 "color": "#FFFFFF"
               },
               {
@@ -17781,7 +17863,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "-2.5% ",
+                "text": "-1.5% ",
                 "color": "#FFFFFF"
               },
               {
@@ -18357,11 +18439,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": ", ",
-                "color": "#AAAAAA"
-              },
-              {
-                "text": "and",
+                "text": ", and",
                 "color": "#AAAAAA"
               }
             ],
@@ -18418,11 +18496,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": ", ",
-                "color": "#AAAAAA"
-              },
-              {
-                "text": "and",
+                "text": ", and",
                 "color": "#AAAAAA"
               }
             ],
@@ -18479,11 +18553,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": ", ",
-                "color": "#AAAAAA"
-              },
-              {
-                "text": "and",
+                "text": ", and",
                 "color": "#AAAAAA"
               }
             ],
@@ -18540,11 +18610,7 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": ", ",
-                "color": "#AAAAAA"
-              },
-              {
-                "text": "and",
+                "text": ", and",
                 "color": "#AAAAAA"
               }
             ],
@@ -19132,7 +19198,8 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "⚔",
+                "text": "",
+                "font": "common",
                 "color": "#FF5555"
               },
               {
@@ -19164,7 +19231,8 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "⚔",
+                "text": "",
+                "font": "common",
                 "color": "#FF5555"
               },
               {
@@ -19196,7 +19264,8 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "⚔",
+                "text": "",
+                "font": "common",
                 "color": "#FF5555"
               },
               {
@@ -20618,7 +20687,8 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "⚔",
+                "text": "",
+                "font": "common",
                 "color": "#55FF55"
               },
               {
@@ -20876,7 +20946,8 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": "⚔",
+                "text": "",
+                "font": "common",
                 "color": "#55FF55"
               },
               {
@@ -21106,7 +21177,16 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": " spends ",
+                "text": " and ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "Buried Light",
+                "underline": true,
+                "color": "#AAAAAA"
+              },
+              {
+                "text": " spend ",
                 "color": "#AAAAAA"
               },
               {
@@ -21159,7 +21239,16 @@
                 "color": "#AAAAAA"
               },
               {
-                "text": " spends ",
+                "text": " and ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "Buried Light",
+                "underline": true,
+                "color": "#AAAAAA"
+              },
+              {
+                "text": " spend ",
                 "color": "#AAAAAA"
               },
               {
