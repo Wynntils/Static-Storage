@@ -39,7 +39,7 @@ if jq -e 'type == "object" and ((has("message") and has("request_id")) or has("e
     exit
 fi
 
-# Reformat the API response to use internalName as the key, then sort keys.
+# Key recipes by internalName, normalize the Pants prefix, and sort keys.
 jq -S 'if type == "array" then
         (map(
             if .internalName == null
@@ -48,7 +48,8 @@ jq -S 'if type == "array" then
             end
         ) | from_entries)
     else .
-    end' < recipes.json.tmp > recipes.json.tmp2
+    end
+    | with_entries(.key |= sub("^Pants"; "Leggings"))' < recipes.json.tmp > recipes.json.tmp2
 # Minimalize the json file
 jq -c < recipes.json.tmp2 > recipes.json
 rm recipes.json.tmp recipes.json.tmp2
