@@ -1,5 +1,5 @@
 {
-  "???֎": {
+  "???": {
     "displayName": "???",
     "level": 80,
     "removed": false
@@ -7,6 +7,11 @@
   "A Grave Mistake": {
     "displayName": "A Grave Mistake",
     "level": 50,
+    "removed": false
+  },
+  "A Headless History": {
+    "displayName": "A Headless History",
+    "level": 64,
     "removed": false
   },
   "A Hunter's Calling": {
@@ -59,11 +64,6 @@
     "level": 78,
     "removed": false
   },
-  "Aldorei^s Secret Part II": {
-    "displayName": "Aldorei's Secret Part II",
-    "level": 78,
-    "removed": false
-  },
   "All Roads To Peace": {
     "displayName": "All Roads To Peace",
     "level": 64,
@@ -87,11 +87,6 @@
   "Arachnids' Ascent": {
     "displayName": "Arachnids' Ascent",
     "level": 14,
-    "removed": false
-  },
-  "Beneath The Depths": {
-    "displayName": "Beneath the Depths",
-    "level": 60,
     "removed": false
   },
   "Beneath the Depths": {
@@ -144,7 +139,7 @@
     "level": 23,
     "removed": false
   },
-  "Cook Assistant֎": {
+  "Cook Assistant": {
     "displayName": "Cook Assistant",
     "level": 3,
     "removed": false
@@ -264,6 +259,11 @@
     "level": 43,
     "removed": false
   },
+  "Finding the Light": {
+    "displayName": "Finding the Light",
+    "level": 71,
+    "removed": false
+  },
   "Flight in Distress": {
     "displayName": "Flight in Distress",
     "level": 75,
@@ -274,12 +274,12 @@
     "level": 72,
     "removed": false
   },
-  "From The Bottom": {
+  "From the Bottom": {
     "displayName": "From the Bottom",
     "level": 81,
     "removed": false
   },
-  "From The Mountains": {
+  "From the Mountains": {
     "displayName": "From the Mountains",
     "level": 67,
     "removed": false
@@ -329,7 +329,7 @@
     "level": 40,
     "removed": false
   },
-  "Infested Plants֎": {
+  "Infested Plants": {
     "displayName": "Infested Plants",
     "level": 4,
     "removed": false
@@ -434,9 +434,14 @@
     "level": 95,
     "removed": false
   },
-  "Out of my Mind֎": {
+  "Out of my Mind": {
     "displayName": "Out of my Mind",
     "level": 63,
+    "removed": false
+  },
+  "Overdue Package": {
+    "displayName": "Overdue Package",
+    "level": 96,
     "removed": false
   },
   "Overture to Despair": {
@@ -474,31 +479,6 @@
     "level": 103,
     "removed": false
   },
-  "Realm of Light I - The Worm Holes": {
-    "displayName": "The Worm Holes",
-    "level": 54,
-    "removed": false
-  },
-  "Realm of Light II - Taproot": {
-    "displayName": "Taproot",
-    "level": 62,
-    "removed": false
-  },
-  "Realm of Light III - A Headless History": {
-    "displayName": "A Headless History",
-    "level": 64,
-    "removed": false
-  },
-  "Realm of Light IV - Finding the Light": {
-    "displayName": "Finding the Light",
-    "level": 71,
-    "removed": false
-  },
-  "Realm of Light V - The Realm of Light": {
-    "displayName": "The Realm of Light",
-    "level": 79,
-    "removed": false
-  },
   "Recipe For Disaster": {
     "displayName": "Recipe For Disaster",
     "level": 96,
@@ -515,11 +495,6 @@
     "removed": false
   },
   "Redbeard's Booty": {
-    "displayName": "Redbeard's Booty",
-    "level": 61,
-    "removed": false
-  },
-  "Redbeard^s Booty": {
     "displayName": "Redbeard's Booty",
     "level": 61,
     "removed": false
@@ -582,6 +557,11 @@
   "Taking the Tower": {
     "displayName": "Taking the Tower",
     "level": 8,
+    "removed": false
+  },
+  "Taproot": {
+    "displayName": "Taproot",
+    "level": 62,
     "removed": false
   },
   "Temple of the Legends": {
@@ -754,12 +734,17 @@
     "level": 75,
     "removed": false
   },
+  "The Worm Holes": {
+    "displayName": "The Worm Holes",
+    "level": 54,
+    "removed": false
+  },
   "Through the Pipes": {
     "displayName": "Through the Pipes",
     "level": 110,
     "removed": false
   },
-  "Tower Of Ascension": {
+  "Tower of Ascension": {
     "displayName": "Tower of Ascension",
     "level": 40,
     "removed": false
