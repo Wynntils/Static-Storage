@@ -1,14 +1,4 @@
 {
-  "Aldorei^s Secret Part II": {
-    "displayName": "Aldorei's Secret Part II",
-    "level": 78,
-    "removed": false
-  },
-  "Beneath The Depths": {
-    "displayName": "Beneath the Depths",
-    "level": 60,
-    "removed": false
-  },
   "Craftmas Chaos": {
 	"displayName": "Craftmas Chaos",
 	"level": 30,
@@ -24,19 +14,9 @@
 	"level": 44,
     "removed": true
   },
-  "Redbeard^s Booty": {
-    "displayName": "Redbeard's Booty",
-    "level": 61,
-    "removed": false
-  },
   "Suspended Flowers": {
 	"displayName": "Suspended Flowers",
 	"level": 14,
     "removed": true
-  },
-  "The Realm of Light": {
-	"displayName": "The Realm of Light",
-	"level": 79,
-    "removed": false
   }
 }
