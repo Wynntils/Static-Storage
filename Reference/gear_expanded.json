@@ -113178,11 +113178,11 @@
       "value": {
         "customModelData": {
           "rangeDispatch": [
-            4586
+            4585
           ]
         },
         "id": "minecraft:potion",
-        "name": "wand.water2"
+        "name": "wand.water1"
       }
     },
     "identifications": {
