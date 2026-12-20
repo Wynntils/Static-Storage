@@ -4,3 +4,6 @@ Utils/__pycache__
 /Generators/assets/
 # File containing local API key
 .local-env
+# Temporary folders of the WynnBuilder generator
+/Reference/wynnbuilder_repo.tmp/
+/Reference/wynnbuilder_versions.tmp/
