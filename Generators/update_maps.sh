@@ -39,11 +39,12 @@ function do_map() {
   X2=$4
   Z1=$5
   Z2=$6
-  MASK_X1=$7
-  MASK_X2=$8
-  MASK_Z1=$9
-  MASK_Z2=${10}
-  MASK_FILE_OVERRIDE=${11}
+  MAIN_AREA=$7
+  MASK_X1=$8
+  MASK_X2=$9
+  MASK_Z1=${10}
+  MASK_Z2=${11}
+  MASK_FILE_OVERRIDE=${12}
 
   echo "===================="
   echo "Processing $NAME..."
@@ -87,7 +88,7 @@ function do_map() {
 
   MASK_FILE_NAME="$WYNNDATA_DIR/Data-Storage/raw/map/masks/map-mask-$FILE.png"
 
-  if [ "$#" -eq 11 ]
+  if [[ -n "$MASK_FILE_OVERRIDE" ]]
     then
       echo "Splitting mask for override: $MASK_FILE_OVERRIDE.png"
       MASK_WIDTH=$((($X2-$X1+1)*512))
@@ -144,6 +145,7 @@ function do_map() {
     "name": "$NAME",
     "url": "$BASE_URL/$MAP_BASE_PATH/$map_name",
     "path": "$MAP_BASE_PATH/$map_name",
+    "mainArea": $MAIN_AREA,
     "x1": $x_min,
     "z1": $z_min,
     "x2": $x_max,
@@ -161,77 +163,77 @@ echo "[" > $JSON_METADATA_FILE
 ## Split the main map into 3 columns and 6 rows
 ## Name is "Main row-col"
 
-do_map "Main 1-1" "main-1-1" -5 -3 -12 -11 -5 3 -12 -1 "main"
-do_map "Main 1-2" "main-1-2" -2 1 -12 -11 -5 3 -12 -1 "main"
-do_map "Main 1-3" "main-1-3" 2 3 -12 -11 -5 3 -12 -1 "main"
+do_map "Main 1-1" "main-1-1" -5 -3 -12 -11 true -5 3 -12 -1 "main"
+do_map "Main 1-2" "main-1-2" -2 1 -12 -11 true -5 3 -12 -1 "main"
+do_map "Main 1-3" "main-1-3" 2 3 -12 -11 true -5 3 -12 -1 "main"
 
-do_map "Main 2-1" "main-2-1" -5 -3 -10 -9 -5 3 -12 -1 "main"
-do_map "Main 2-2" "main-2-2" -2 1 -10 -9 -5 3 -12 -1 "main"
-do_map "Main 2-3" "main-2-3" 2 3 -10 -9 -5 3 -12 -1 "main"
+do_map "Main 2-1" "main-2-1" -5 -3 -10 -9 true -5 3 -12 -1 "main"
+do_map "Main 2-2" "main-2-2" -2 1 -10 -9 true -5 3 -12 -1 "main"
+do_map "Main 2-3" "main-2-3" 2 3 -10 -9 true -5 3 -12 -1 "main"
 
-do_map "Main 3-1" "main-3-1" -5 -3 -8 -7 -5 3 -12 -1 "main"
-do_map "Main 3-2" "main-3-2" -2 1 -8 -7 -5 3 -12 -1 "main"
-do_map "Main 3-3" "main-3-3" 2 3 -8 -7 -5 3 -12 -1 "main"
+do_map "Main 3-1" "main-3-1" -5 -3 -8 -7 true -5 3 -12 -1 "main"
+do_map "Main 3-2" "main-3-2" -2 1 -8 -7 true -5 3 -12 -1 "main"
+do_map "Main 3-3" "main-3-3" 2 3 -8 -7 true -5 3 -12 -1 "main"
 
-do_map "Main 4-1" "main-4-1" -5 -3 -6 -5 -5 3 -12 -1 "main"
-do_map "Main 4-2" "main-4-2" -2 1 -6 -5 -5 3 -12 -1 "main"
-do_map "Main 4-3" "main-4-3" 2 3 -6 -5 -5 3 -12 -1 "main"
+do_map "Main 4-1" "main-4-1" -5 -3 -6 -5 true -5 3 -12 -1 "main"
+do_map "Main 4-2" "main-4-2" -2 1 -6 -5 true -5 3 -12 -1 "main"
+do_map "Main 4-3" "main-4-3" 2 3 -6 -5 true -5 3 -12 -1 "main"
 
-do_map "Main 5-1" "main-5-1" -5 -3 -4 -3 -5 3 -12 -1 "main"
-do_map "Main 5-2" "main-5-2" -2 1 -4 -3 -5 3 -12 -1 "main"
-do_map "Main 5-3" "main-5-3" 2 3 -4 -3 -5 3 -12 -1 "main"
+do_map "Main 5-1" "main-5-1" -5 -3 -4 -3 true -5 3 -12 -1 "main"
+do_map "Main 5-2" "main-5-2" -2 1 -4 -3 true -5 3 -12 -1 "main"
+do_map "Main 5-3" "main-5-3" 2 3 -4 -3 true -5 3 -12 -1 "main"
 
-do_map "Main 6-1" "main-6-1" -5 -3 -2 -1 -5 3 -12 -1 "main"
-do_map "Main 6-2" "main-6-2" -2 1 -2 -1 -5 3 -12 -1 "main"
-do_map "Main 6-3" "main-6-3" 2 3 -2 -1 -5 3 -12 -1 "main"
+do_map "Main 6-1" "main-6-1" -5 -3 -2 -1 true -5 3 -12 -1 "main"
+do_map "Main 6-2" "main-6-2" -2 1 -2 -1 true -5 3 -12 -1 "main"
+do_map "Main 6-3" "main-6-3" 2 3 -2 -1 true -5 3 -12 -1 "main"
 
-do_map "Ceralus Farm 1" "ceralus-1" -10 -7 -3 -3
-do_map "Ceralus Farm 2" "ceralus-2" -17 -16 -3 -3
-do_map "Deja Vu" "deja-vu" -9 -8 2 2
-do_map "King's Recruit" "kings-recruit" -21 -21 -5 -4
-do_map "Misadventure on the Sea" "misadventure-on-the-sea" -7 -5 30 32
-do_map "Realm of Light" "realm-of-light" -3 -2 -13 -12
-do_map "Seaskipper" "seaskipper" 31 32 30 30
-do_map "Sunset Valley" "sunset-valley" -4 -3 19 19
-do_map "The Void" "void" 26 27 -10 -7
-do_map "Wynnter Fair" "wynnter-fair" -3 -2 31 32
-do_map "Wynnter Fair Parkour" "wynnter-fair-parkour" -4 -4 35 36
-do_map "A Sandy Scandal 1" "sandy-scandal-1" -28 -27 40 41
-do_map "A Sandy Scandal 2" "sandy-scandal-2" -30 -29 40 40
-do_map "A Sandy Scandal 3" "sandy-scandal-3" -34 -33 41 42
-do_map "Kingdom of Sand 1" "kingdom-of-sand-1" 3 4 -4 -4
-do_map "Kingdom of Sand 2" "kingdom-of-sand-2" 4 5 1 1
-do_map "Kingdom of Sand 3" "kingdom-of-sand-3" 6 6 -3 -3
-do_map "Kingdom of Sand 4" "kingdom-of-sand-4" 11 11 -5 -4
-do_map "Kingdom of Sand 5" "kingdom-of-sand-5" 15 16 -4 -4
-do_map "Talespun Citadel" "talespun-citadel" -3 -3 19 20
-do_map "Ozoth's Nest" "ozoths-nest" -32 -32 2 3
-do_map "Death's Realm" "deaths-realm" 0 1 -16 -15
-do_map "Little Wing Navigation" "little-wing-navigation" 6 6 -10 -9
-do_map "On Board Little Wing" "on-board-little-wing" 4 5 -9 -8
-do_map "Gateway Island" "gateway-island" 38 39 -10 -9
-do_map "Gateway Island Crash" "gateway-island-crash" 41 41 -9 -9
-do_map "The Feathers Fly Part II, Corkus City Plant" "feathers-fly-corkus-city-plant" -1 0 40 41
-do_map "Burning Bonds, Changeling Fight" "burning-bonds-changeling-fight" 11 11 -39 -38
-do_map "Apotheosis, Hyloch" "apotheosis-hyloch" -4 -4 9 9
-do_map "Echoes of Change, Escape" "echoes-of-change-escape" -4 -4 4 5
-do_map "Overture to Despair, Fort Escape" "overture-to-despair-fort-escape" -3 -3 11 11
-do_map "The Strong Survive, Commander Fight" "the-strong-survive-commander-fight" -23 -23 12 12
-do_map "Revelations in Fall, Zhiraok fight" "revelations-in-fall-zhiraok-fight" -14 -14 3 3
-do_map "Ensemble of Hope, Elevator Fight" "ensemble-of-hope-elevator-fight" -1 0 10 10
-do_map "Apotheosis, Tasim Fight" "apotheosis-tasim-fight" -5 -5 11 11
-do_map "Apotheosis, Queen Fight" "apotheosis-queen-fight" -6 -6 11 11
-do_map "A Journey Home, Fort Torran" "a-journey-home-fort-torran" 9 10 -37 -37
-do_map "Taproot, Light Forest" "taproot-light-forest" -5 -3 -15 -13
-do_map "Find the Light, Lari Fight" "find-the-light-lari-fight" -2 -2 -26 -25
-do_map "Shattered Minds, Strange Forest" "shattered-minds-strange-forest" 48 49 45 47
-do_map "Mixed Feelings, Corkus Docks" "mixed-feelings-corkus-docks" -12 -12 -6 -5
-do_map "Cowfusion, Canyon of the Lost" "cowfusion-canyon-of-the-lost" -30 -30 37 37
-do_map "Redbeard's Booty, Island Choices" "redbeards-booty-island-choices" 16 17 13 13
-do_map "Redbeard's Booty, Islands" "redbeards-booty-islands" -16 -15 -8 -7
-do_map "Redbeard's Booty, Island 4" "redbeards-booty-island-4" -1 0 -30 -30
-do_map "Reclaiming the House, Fort" "reclaiming-the-house-fort" -18 -17 14 15
-do_map "Aldorei's Secret Part II, Canyon" "aldoreis-secret-part-ii-canyon" 10 11 13 15
+do_map "Ceralus Farm 1" "ceralus-1" -10 -7 -3 -3 false
+do_map "Ceralus Farm 2" "ceralus-2" -17 -16 -3 -3 false
+do_map "Deja Vu" "deja-vu" -9 -8 2 2 false
+do_map "King's Recruit" "kings-recruit" -21 -21 -5 -4 false
+do_map "Misadventure on the Sea" "misadventure-on-the-sea" -7 -5 30 32 false
+do_map "Realm of Light" "realm-of-light" -3 -2 -13 -12 true
+do_map "Seaskipper" "seaskipper" 31 32 30 30 false
+do_map "Sunset Valley" "sunset-valley" -4 -3 19 19 false
+do_map "The Void" "void" 26 27 -10 -7 true
+do_map "Wynnter Fair" "wynnter-fair" -3 -2 31 32 false
+do_map "Wynnter Fair Parkour" "wynnter-fair-parkour" -4 -4 35 36 false
+do_map "A Sandy Scandal 1" "sandy-scandal-1" -28 -27 40 41 false
+do_map "A Sandy Scandal 2" "sandy-scandal-2" -30 -29 40 40 false
+do_map "A Sandy Scandal 3" "sandy-scandal-3" -34 -33 41 42 false
+do_map "Kingdom of Sand 1" "kingdom-of-sand-1" 3 4 -4 -4 false
+do_map "Kingdom of Sand 2" "kingdom-of-sand-2" 4 5 1 1 false
+do_map "Kingdom of Sand 3" "kingdom-of-sand-3" 6 6 -3 -3 false
+do_map "Kingdom of Sand 4" "kingdom-of-sand-4" 11 11 -5 -4 false
+do_map "Kingdom of Sand 5" "kingdom-of-sand-5" 15 16 -4 -4 false
+do_map "Talespun Citadel" "talespun-citadel" -3 -3 19 20 false
+do_map "Ozoth's Nest" "ozoths-nest" -32 -32 2 3 false
+do_map "Death's Realm" "deaths-realm" 0 1 -16 -15 false
+do_map "Little Wing Navigation" "little-wing-navigation" 6 6 -10 -9 false
+do_map "On Board Little Wing" "on-board-little-wing" 4 5 -9 -8 false
+do_map "Gateway Island" "gateway-island" 38 39 -10 -9 false
+do_map "Gateway Island Crash" "gateway-island-crash" 41 41 -9 -9 false
+do_map "The Feathers Fly Part II, Corkus City Plant" "feathers-fly-corkus-city-plant" -1 0 40 41 false
+do_map "Burning Bonds, Changeling Fight" "burning-bonds-changeling-fight" 11 11 -39 -38 false
+do_map "Apotheosis, Hyloch" "apotheosis-hyloch" -4 -4 9 9 false
+do_map "Echoes of Change, Escape" "echoes-of-change-escape" -4 -4 4 5 false
+do_map "Overture to Despair, Fort Escape" "overture-to-despair-fort-escape" -3 -3 11 11 false
+do_map "The Strong Survive, Commander Fight" "the-strong-survive-commander-fight" -23 -23 12 12 false
+do_map "Revelations in Fall, Zhiraok fight" "revelations-in-fall-zhiraok-fight" -14 -14 3 3 false
+do_map "Ensemble of Hope, Elevator Fight" "ensemble-of-hope-elevator-fight" -1 0 10 10 false
+do_map "Apotheosis, Tasim Fight" "apotheosis-tasim-fight" -5 -5 11 11 false
+do_map "Apotheosis, Queen Fight" "apotheosis-queen-fight" -6 -6 11 11 false
+do_map "A Journey Home, Fort Torran" "a-journey-home-fort-torran" 9 10 -37 -37 false
+do_map "Taproot, Light Forest" "taproot-light-forest" -5 -3 -15 -13 false
+do_map "Find the Light, Lari Fight" "find-the-light-lari-fight" -2 -2 -26 -25 false
+do_map "Shattered Minds, Strange Forest" "shattered-minds-strange-forest" 48 49 45 47 false
+do_map "Mixed Feelings, Corkus Docks" "mixed-feelings-corkus-docks" -12 -12 -6 -5 false
+do_map "Cowfusion, Canyon of the Lost" "cowfusion-canyon-of-the-lost" -30 -30 37 37 false
+do_map "Redbeard's Booty, Island Choices" "redbeards-booty-island-choices" 16 17 13 13 false
+do_map "Redbeard's Booty, Islands" "redbeards-booty-islands" -16 -15 -8 -7 false
+do_map "Redbeard's Booty, Island 4" "redbeards-booty-island-4" -1 0 -30 -30 false
+do_map "Reclaiming the House, Fort" "reclaiming-the-house-fort" -18 -17 14 15 false
+do_map "Aldorei's Secret Part II, Canyon" "aldoreis-secret-part-ii-canyon" 10 11 13 15 false
 
 # Remove the trailing comma
 $HEAD -n -1 $JSON_METADATA_FILE > $JSON_METADATA_FILE.tmp
@@ -247,3 +249,5 @@ jq '. = [.[] | if (.id == "dataStaticMaps") then (.md5 = "'$MD5'") else . end]' 
 mv $WYNNDATA_DIR/Data-Storage/urls.json.tmp $WYNNDATA_DIR/Data-Storage/urls.json
 
 rm -rf $WYNNDATA_DIR/tmp
+
+echo "Updated maps"
