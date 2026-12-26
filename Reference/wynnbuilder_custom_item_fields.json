@@ -1,0 +1,604 @@
+[
+  {
+    "name": "name",
+    "type": "text"
+  },
+  {
+    "name": "lore",
+    "type": "text"
+  },
+  {
+    "name": "tier",
+    "type": "enum",
+    "values": [
+      "Normal",
+      "Unique",
+      "Rare",
+      "Legendary",
+      "Fabled",
+      "Mythic",
+      "Set",
+      "Crafted"
+    ]
+  },
+  {
+    "name": "set",
+    "type": "text"
+  },
+  {
+    "name": "slots",
+    "type": "number"
+  },
+  {
+    "name": "type",
+    "type": "enum",
+    "values": [
+      "helmet",
+      "chestplate",
+      "leggings",
+      "boots",
+      "ring",
+      "bracelet",
+      "necklace",
+      "wand",
+      "spear",
+      "bow",
+      "dagger",
+      "relik",
+      "potion",
+      "scroll",
+      "food",
+      "weaponTome",
+      "armorTome",
+      "guildTome",
+      "lootrunTome",
+      "gatherXpTome",
+      "dungeonXpTome",
+      "mobXpTome"
+    ]
+  },
+  {
+    "name": "material",
+    "type": "text"
+  },
+  {
+    "name": "drop",
+    "type": "text"
+  },
+  {
+    "name": "quest",
+    "type": "text"
+  },
+  {
+    "name": "nDam",
+    "type": "text"
+  },
+  {
+    "name": "fDam",
+    "type": "text"
+  },
+  {
+    "name": "wDam",
+    "type": "text"
+  },
+  {
+    "name": "aDam",
+    "type": "text"
+  },
+  {
+    "name": "tDam",
+    "type": "text"
+  },
+  {
+    "name": "eDam",
+    "type": "text"
+  },
+  {
+    "name": "atkSpd",
+    "type": "enum",
+    "values": [
+      "SUPER_SLOW",
+      "VERY_SLOW",
+      "SLOW",
+      "NORMAL",
+      "FAST",
+      "VERY_FAST",
+      "SUPER_FAST"
+    ]
+  },
+  {
+    "name": "hp",
+    "type": "number"
+  },
+  {
+    "name": "fDef",
+    "type": "number"
+  },
+  {
+    "name": "wDef",
+    "type": "number"
+  },
+  {
+    "name": "aDef",
+    "type": "number"
+  },
+  {
+    "name": "tDef",
+    "type": "number"
+  },
+  {
+    "name": "eDef",
+    "type": "number"
+  },
+  {
+    "name": "lvl",
+    "type": "number"
+  },
+  {
+    "name": "classReq",
+    "type": "enum",
+    "values": [
+      "Warrior",
+      "Assassin",
+      "Mage",
+      "Archer",
+      "Shaman"
+    ]
+  },
+  {
+    "name": "strReq",
+    "type": "number"
+  },
+  {
+    "name": "dexReq",
+    "type": "number"
+  },
+  {
+    "name": "intReq",
+    "type": "number"
+  },
+  {
+    "name": "defReq",
+    "type": "number"
+  },
+  {
+    "name": "agiReq",
+    "type": "number"
+  },
+  {
+    "name": "rawStrength",
+    "type": "number"
+  },
+  {
+    "name": "rawDexterity",
+    "type": "number"
+  },
+  {
+    "name": "rawIntelligence",
+    "type": "number"
+  },
+  {
+    "name": "rawAgility",
+    "type": "number"
+  },
+  {
+    "name": "rawDefence",
+    "type": "number"
+  },
+  {
+    "name": "id",
+    "type": "number"
+  },
+  {
+    "name": "skillpoints",
+    "type": "number"
+  },
+  {
+    "name": "reqs",
+    "type": "number"
+  },
+  {
+    "name": "nDam_",
+    "type": "text"
+  },
+  {
+    "name": "fDam_",
+    "type": "text"
+  },
+  {
+    "name": "wDam_",
+    "type": "text"
+  },
+  {
+    "name": "aDam_",
+    "type": "text"
+  },
+  {
+    "name": "tDam_",
+    "type": "text"
+  },
+  {
+    "name": "eDam_",
+    "type": "text"
+  },
+  {
+    "name": "majorIds",
+    "type": "text"
+  },
+  {
+    "name": "healthRegen",
+    "type": "range"
+  },
+  {
+    "name": "manaRegen",
+    "type": "range"
+  },
+  {
+    "name": "spellDamage",
+    "type": "range"
+  },
+  {
+    "name": "mainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "lifeSteal",
+    "type": "range"
+  },
+  {
+    "name": "manaSteal",
+    "type": "range"
+  },
+  {
+    "name": "combatExperience",
+    "type": "range"
+  },
+  {
+    "name": "lootBonus",
+    "type": "range"
+  },
+  {
+    "name": "reflection",
+    "type": "range"
+  },
+  {
+    "name": "thorns",
+    "type": "range"
+  },
+  {
+    "name": "exploding",
+    "type": "range"
+  },
+  {
+    "name": "walkSpeed",
+    "type": "range"
+  },
+  {
+    "name": "rawAttackSpeed",
+    "type": "range"
+  },
+  {
+    "name": "poison",
+    "type": "range"
+  },
+  {
+    "name": "rawHealth",
+    "type": "range"
+  },
+  {
+    "name": "soulPointRegen",
+    "type": "range"
+  },
+  {
+    "name": "stealing",
+    "type": "range"
+  },
+  {
+    "name": "healthRegenRaw",
+    "type": "range"
+  },
+  {
+    "name": "rawSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "fireDamage",
+    "type": "range"
+  },
+  {
+    "name": "waterDamage",
+    "type": "range"
+  },
+  {
+    "name": "airDamage",
+    "type": "range"
+  },
+  {
+    "name": "thunderDamage",
+    "type": "range"
+  },
+  {
+    "name": "earthDamage",
+    "type": "range"
+  },
+  {
+    "name": "fireDefence",
+    "type": "range"
+  },
+  {
+    "name": "waterDefence",
+    "type": "range"
+  },
+  {
+    "name": "airDefence",
+    "type": "range"
+  },
+  {
+    "name": "thunderDefence",
+    "type": "range"
+  },
+  {
+    "name": "earthDefence",
+    "type": "range"
+  },
+  {
+    "name": "1stSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "raw1stSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "2ndSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "raw2ndSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "3rdSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "raw3rdSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "4thSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "raw4thSpellCost",
+    "type": "range"
+  },
+  {
+    "name": "rawElementalSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "sprint",
+    "type": "range"
+  },
+  {
+    "name": "sprintRegen",
+    "type": "range"
+  },
+  {
+    "name": "jumpHeight",
+    "type": "range"
+  },
+  {
+    "name": "lootQuality",
+    "type": "range"
+  },
+  {
+    "name": "gatherXpBonus",
+    "type": "range"
+  },
+  {
+    "name": "gatherSpeed",
+    "type": "range"
+  },
+  {
+    "name": "durability",
+    "type": "text"
+  },
+  {
+    "name": "duration",
+    "type": "text"
+  },
+  {
+    "name": "charges",
+    "type": "number"
+  },
+  {
+    "name": "rawMaxMana",
+    "type": "range"
+  },
+  {
+    "name": "criticalDamageBonus",
+    "type": "range"
+  },
+  {
+    "name": "rawNeutralSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawEarthSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawThunderSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawWaterSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawFireSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawAirSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "elementalSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "neutralSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "earthSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "thunderSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "waterSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "fireSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "airSpellDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawElementalMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawNeutralMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawEarthMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawThunderMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawWaterMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawFireMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawAirMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "elementalMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "neutralMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "earthMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "thunderMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "waterMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "fireMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "airMainAttackDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawElementalDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawNeutralDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawEarthDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawThunderDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawWaterDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawFireDamage",
+    "type": "range"
+  },
+  {
+    "name": "rawAirDamage",
+    "type": "range"
+  },
+  {
+    "name": "damage",
+    "type": "range"
+  },
+  {
+    "name": "elementalDamage",
+    "type": "range"
+  },
+  {
+    "name": "neutralDamage",
+    "type": "range"
+  },
+  {
+    "name": "healingEfficiency",
+    "type": "range"
+  },
+  {
+    "name": "mainAttackRange",
+    "type": "range"
+  },
+  {
+    "name": "knockback",
+    "type": "range"
+  },
+  {
+    "name": "weakenEnemy",
+    "type": "range"
+  },
+  {
+    "name": "slowEnemy",
+    "type": "range"
+  },
+  {
+    "name": "elementalDefence",
+    "type": "range"
+  }
+]
