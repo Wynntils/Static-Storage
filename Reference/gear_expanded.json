@@ -106532,6 +106532,48 @@
     "tier": "rare",
     "type": "armour"
   },
+  "Explosive Wynnter Sweater": {
+    "base": {
+      "baseFireDefence": 3,
+      "baseHealth": -25
+    },
+    "dropRestriction": "never",
+    "elements": [
+      "fire"
+    ],
+    "emblem": "shield_1",
+    "icon": {
+      "format": "attribute",
+      "value": {
+        "customModelData": {
+          "rangeDispatch": [
+            11
+          ]
+        },
+        "id": "minecraft:leather_chestplate",
+        "name": "chestplate.pale_leather"
+      }
+    },
+    "identifications": {
+      "exploding": 25
+    },
+    "identified": true,
+    "internalName": "Explosive Wynnter Sweater",
+    "lore": "<span class='font-ascii' style='color:#AAAAAA'>The sweater looks like it might have had a quote knitted onto the front, but has been lined with too many explosives to make out the words.</span>",
+    "requirements": {
+      "level": 1
+    },
+    "restriction": "none",
+    "subType": "chestplate",
+    "tier": "unique",
+    "type": "armour",
+    "jsonLore": [
+      {
+        "text": "The sweater looks like it might have had a quote knitted onto the front, but has been lined with too many explosives to make out the words.",
+        "color": "#AAAAAA"
+      }
+    ]
+  },
   "Extinction": {
     "base": {
       "baseAirDefence": -30,
