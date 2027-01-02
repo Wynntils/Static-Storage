@@ -84,5 +84,13 @@
             ],
             "fingerprints": []
         }
+    },
+    "Hummingbird Carving": {
+        "base": {
+            "textures": [
+                "b2165d5534e2d09fd6b8b4ac7d00f8670efddf0fba233b9f2cea8ddbabdc693e"
+            ],
+            "fingerprints": []
+        }
     }
 }
